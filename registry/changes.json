@@ -1,7 +1,77 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-11-28T07:41:28Z",
+  "generated_at": "2026-11-28T19:57:24Z",
   "changes": [
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "mistral-prompting",
+      "change_type": "content_changed",
+      "previous_hash": "2ac2f5e86c104fe0abcb1d17cf93e114480ec6ea9261a17ca96f12931b6b9803",
+      "new_hash": "f8a505f24a94fefdb5489225c09b8bbf15f7365024af0b33f83c4c2423f08e0e",
+      "source_url": "https://docs.mistral.ai/inference/prompting",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "mistral-labs",
+      "change_type": "content_changed",
+      "previous_hash": "35ae27a75164f745491312e3fada4e52b5f53a2cda36d49aaac47b31a16ff9a0",
+      "new_hash": "8703857e2cb8a16306a1ec08a49514d9957ad1f78073159ae72b4a1629f15e7b",
+      "source_url": "https://docs.mistral.ai/inference/labs",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "mistral-lifecycle",
+      "change_type": "content_changed",
+      "previous_hash": "7d9c98cbcd10c6488b72aa4a0d12ce7a8d55c92635df71338cb552a5da902d67",
+      "new_hash": "26094794fda146c46b838f4fcf4c13c14ad0180a6c5d841a69033b644a5925f5",
+      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "mistral-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "f0227018d731fce107b236b6bc2ad53524ea30b456240b4ab82a7c4002e5350c",
+      "new_hash": "dd429fb1357ff54d0cce59898446b9af847188c58566accdb39055acd5a634ba",
+      "source_url": "https://docs.mistral.ai/inference/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "ccee0bf94049bdcf73fa1715eebeb0fcae585a065419452182ce10a2211a7efa",
+      "new_hash": "184d43633134c9ac49faf7fd046011997dce5c90d23725db6d3f7434855fce76",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "b7339d3b458393c05db4c1dc6bb5369d6d54a9eadd7d105ed661a2a19daed8b4",
+      "new_hash": "184d43633134c9ac49faf7fd046011997dce5c90d23725db6d3f7434855fce76",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-11-28T19:57:24Z",
+      "entity_type": "source",
+      "entity_key": "mistral-models",
+      "change_type": "content_changed",
+      "previous_hash": "c0c57f1fe173db521ca058569405493cf96fd54917fab5d244b4d3ea0e3fe341",
+      "new_hash": "d709bccf50f73ea9f5cc6364a61a6b651649d3319bb2a47ae8b4f6933ad6cbb3",
+      "source_url": "https://docs.mistral.ai/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-11-28T07:41:28Z",
       "entity_type": "source",
@@ -9931,76 +10001,6 @@
       "new_hash": "db23027fb55c34149661214de52337fbf12c1f769d552ce053dc69167962a216",
       "source_url": "https://developers.openai.com/api/docs/models/gpt-4.1",
       "summary": "Verified semantic facts changed on the official OpenAI model detail page."
-    },
-    {
-      "observed_at": "2026-10-02T13:51:56Z",
-      "entity_type": "model_semantics",
-      "entity_key": "openai:gpt-4",
-      "change_type": "semantic_changed",
-      "previous_hash": "c19564e9070b0a8596c499b1d4f502086d0eddc1558aba048ff1e177f7122354",
-      "new_hash": "2c6cf03e1043e7363a1cdc0e72604030415f4cf11ddd1e1f1835f0b05b0baa86",
-      "source_url": "https://developers.openai.com/api/docs/models/gpt-4",
-      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
-    },
-    {
-      "observed_at": "2026-10-02T12:27:02Z",
-      "entity_type": "model_candidate",
-      "entity_key": "meta:llama-4-scout",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-02T12:27:02Z",
-      "entity_type": "model_semantics",
-      "entity_key": "meta:llama-4-scout",
-      "change_type": "semantic_verified",
-      "previous_hash": null,
-      "new_hash": "af0ddf1b8353d4f871b44574b8b22d271bba0e6902894b7f449423d089451305",
-      "source_url": "https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/MODEL_CARD.md",
-      "summary": "Deterministic facts were verified from the official Meta model detail page."
-    },
-    {
-      "observed_at": "2026-10-02T12:27:02Z",
-      "entity_type": "model_candidate",
-      "entity_key": "meta:llama-4-maverick",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-02T12:27:02Z",
-      "entity_type": "model_semantics",
-      "entity_key": "meta:llama-4-maverick",
-      "change_type": "semantic_verified",
-      "previous_hash": null,
-      "new_hash": "339259f5b1c223168c0377ce2ee46f2deb3a8ba9d147816bc928f0021601b55e",
-      "source_url": "https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/MODEL_CARD.md",
-      "summary": "Deterministic facts were verified from the official Meta model detail page."
-    },
-    {
-      "observed_at": "2026-10-02T12:27:02Z",
-      "entity_type": "model_candidate",
-      "entity_key": "meta:llama-3-3-70b",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-02T12:27:02Z",
-      "entity_type": "model_candidate",
-      "entity_key": "meta:llama-3-1-70b",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
     }
   ]
 }
