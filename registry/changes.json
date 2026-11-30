@@ -1,7 +1,17 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-11-29T20:27:37Z",
+  "generated_at": "2026-11-30T08:10:12Z",
   "changes": [
+    {
+      "observed_at": "2026-11-30T08:10:12Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "7e11ed314e7c42fbe653df11a7aecf100968eb7db05c6135b6cd2a4274912648",
+      "new_hash": "184d43633134c9ac49faf7fd046011997dce5c90d23725db6d3f7434855fce76",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-11-29T07:19:05Z",
       "entity_type": "source",
@@ -9990,16 +10000,6 @@
       "previous_hash": "53a69244f9647bf240f026b8c45965b28678067865059b6c2731473fe78ac594",
       "new_hash": "3cfe223ffbfa1a46beab279ecc7ab18953c491290aa43c4fb933de124ac7154e",
       "source_url": "https://developers.openai.com/api/docs/models/gpt-5",
-      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
-    },
-    {
-      "observed_at": "2026-10-02T13:51:56Z",
-      "entity_type": "model_semantics",
-      "entity_key": "openai:gpt-4o",
-      "change_type": "semantic_changed",
-      "previous_hash": "bb6f6aa4709138157254d69f394b670c6140b27187004faa05a207ff498f8ff8",
-      "new_hash": "2ef6e00cab01237baa42fe1632438d3cd2dc0b9a7b95920beb0111151c4ad29d",
-      "source_url": "https://developers.openai.com/api/docs/models/gpt-4o",
       "summary": "Verified semantic facts changed on the official OpenAI model detail page."
     }
   ]
