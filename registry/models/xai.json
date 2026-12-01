@@ -1,7 +1,7 @@
 {
   "schema_version": "0.19.0",
   "provider": "xai",
-  "generated_at": "2026-11-30T08:10:12Z",
+  "generated_at": "2026-12-01T01:54:43Z",
   "semantics": {
     "present_in_current_sources": "True means the deterministic discovery adapter found this candidate during the current refresh. It does not by itself prove API availability or product availability.",
     "verification_state": "verified_official_detail means facts were parsed during this refresh from a matching official model detail page. verified_official_detail_stale preserves previously verified facts but they must be revalidated before being treated as current."
@@ -20,25 +20,25 @@
         "effective_date": "2026-05-15",
         "redirect_target": "grok-4.3",
         "redirect_reasoning_effort": "none",
-        "source_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+        "source_url": "https://docs.grok.com/developers/migration/may-15-retirement"
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement"
+        "https://docs.grok.com/developers/migration/may-15-retirement"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
       "semantic_hash": null,
-      "semantic_error": "RuntimeError: unexpected redirect to https://docs.x.ai/developers/models",
+      "semantic_error": "RuntimeError: unexpected redirect to https://docs.grok.com/developers/models",
       "facts": {},
       "notes": [
         "Automatically discovered from official provider documentation.",
@@ -58,25 +58,25 @@
         "effective_date": "2026-05-15",
         "redirect_target": "grok-4.3",
         "redirect_reasoning_effort": "low",
-        "source_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+        "source_url": "https://docs.grok.com/developers/migration/may-15-retirement"
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement"
+        "https://docs.grok.com/developers/migration/may-15-retirement"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
       "semantic_hash": null,
-      "semantic_error": "RuntimeError: unexpected redirect to https://docs.x.ai/developers/models",
+      "semantic_error": "RuntimeError: unexpected redirect to https://docs.grok.com/developers/models",
       "facts": {},
       "notes": [
         "Automatically discovered from official provider documentation.",
@@ -96,25 +96,25 @@
         "effective_date": "2026-05-15",
         "redirect_target": "grok-4.3",
         "redirect_reasoning_effort": "none",
-        "source_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+        "source_url": "https://docs.grok.com/developers/migration/may-15-retirement"
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement"
+        "https://docs.grok.com/developers/migration/may-15-retirement"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
       "semantic_hash": null,
-      "semantic_error": "RuntimeError: unexpected redirect to https://docs.x.ai/developers/models",
+      "semantic_error": "RuntimeError: unexpected redirect to https://docs.grok.com/developers/models",
       "facts": {},
       "notes": [
         "Automatically discovered from official provider documentation.",
@@ -134,25 +134,25 @@
         "effective_date": "2026-05-15",
         "redirect_target": "grok-4.3",
         "redirect_reasoning_effort": "low",
-        "source_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+        "source_url": "https://docs.grok.com/developers/migration/may-15-retirement"
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement"
+        "https://docs.grok.com/developers/migration/may-15-retirement"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
       "semantic_hash": null,
-      "semantic_error": "RuntimeError: unexpected redirect to https://docs.x.ai/developers/models",
+      "semantic_error": "RuntimeError: unexpected redirect to https://docs.grok.com/developers/models",
       "facts": {},
       "notes": [
         "Automatically discovered from official provider documentation.",
@@ -172,25 +172,25 @@
         "effective_date": "2026-05-15",
         "redirect_target": "grok-4.3",
         "redirect_reasoning_effort": "none",
-        "source_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+        "source_url": "https://docs.grok.com/developers/migration/may-15-retirement"
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement"
+        "https://docs.grok.com/developers/migration/may-15-retirement"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
       "semantic_hash": null,
-      "semantic_error": "RuntimeError: unexpected redirect to https://docs.x.ai/developers/models",
+      "semantic_error": "RuntimeError: unexpected redirect to https://docs.grok.com/developers/models",
       "facts": {},
       "notes": [
         "Automatically discovered from official provider documentation.",
@@ -210,25 +210,25 @@
         "effective_date": "2026-05-15",
         "redirect_target": "grok-4.3",
         "redirect_reasoning_effort": "low",
-        "source_url": "https://docs.x.ai/developers/migration/may-15-retirement"
+        "source_url": "https://docs.grok.com/developers/migration/may-15-retirement"
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement"
+        "https://docs.grok.com/developers/migration/may-15-retirement"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
       "semantic_hash": null,
-      "semantic_error": "RuntimeError: unexpected redirect to https://docs.x.ai/developers/models",
+      "semantic_error": "RuntimeError: unexpected redirect to https://docs.grok.com/developers/models",
       "facts": {},
       "notes": [
         "Automatically discovered from official provider documentation.",
@@ -246,16 +246,16 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-models"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/models"
+        "https://docs.grok.com/developers/models"
       ],
       "source_hashes": {
-        "xai-models": "a03b55bf23eb0a05b7254870947f4f037237167063a614497bb7c46a5a82f4ed"
+        "xai-models": "d62c704396d6741b0e921c0415cac7865769952ce0a2bd5179ac5c73ed2c8b39"
       },
       "semantic_verified_at": null,
       "semantic_source_url": null,
@@ -278,23 +278,23 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce"
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.20-0309-non-reasoning",
-      "semantic_hash": "a890aa239e0de3e9db5557bbe7ce03f5754b70801dd4222903150c74e1d5a315",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-non-reasoning",
+      "semantic_hash": "b694e72d52ddb297256f31415ee1ab66632b9c93ff600f5db2073a3b1b50c47d",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.20-0309-non-reasoning",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-non-reasoning",
         "context_window_tokens": 1000000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -316,7 +316,7 @@
             "cached_input": 0.4,
             "output": 5.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -341,23 +341,23 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce"
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning",
-      "semantic_hash": "c4179c3c5bb0e140e11a4d77fb2dcc27ab78ca30258af1018495520b3814a74a",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning",
+      "semantic_hash": "e8fe017538061d5cf9ea7332d060663f0bd952b35e14df4ae483ce510b19b70c",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning",
         "context_window_tokens": 1000000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -379,7 +379,7 @@
             "cached_input": 0.4,
             "output": 5.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -404,23 +404,23 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce"
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.20-multi-agent-0309",
-      "semantic_hash": "d168288697c75244d73645550e14edd27cf712335f78bea999fc002ceb187492",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-multi-agent-0309",
+      "semantic_hash": "da1893aba69f4ac815ae9fb90a525e71eb5e6961d651eae4f940e074913ce821",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.20-multi-agent-0309",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.20-multi-agent-0309",
         "context_window_tokens": 1000000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -442,7 +442,7 @@
             "cached_input": 0.4,
             "output": 5.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -467,26 +467,26 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing",
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/migration/may-15-retirement",
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/migration/may-15-retirement",
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903",
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce"
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab",
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.3",
-      "semantic_hash": "a8466d17a38fb3de478796f9f2185deab55c54aac583969427e28e1fe22fd2db",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.3",
+      "semantic_hash": "1491e5e1c11b55795a8c084ea53b42e9d67a41057868e22632bda5ac1da1de9a",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.3",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.3",
         "context_window_tokens": 1000000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -508,7 +508,7 @@
             "cached_input": 0.4,
             "output": 5.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -539,23 +539,23 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce"
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.5",
-      "semantic_hash": "3d2425fc82dde0edc91033da3c3f0f55cea568a3a03d6c14c243d428a462230d",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.5",
+      "semantic_hash": "535ce8df6d33ee8dcc7dff43a9073242bf516cd6fa79934017280dd6d4d8bada",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.5",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.5",
         "context_window_tokens": 500000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -577,7 +577,7 @@
             "cached_input": 0.6,
             "output": 12.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -607,23 +607,23 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce"
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.6",
-      "semantic_hash": "fdc4f6b597530cfad72cdcf581b3e12f157be744bb38bf8809a9352f8f31b99e",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.6",
+      "semantic_hash": "c624d4c55fa13cc99fca532e682644cd699f449ecd71fdcd110e33bfe0515096",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.6",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.6",
         "context_window_tokens": 500000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -645,7 +645,7 @@
             "cached_input": 1.0,
             "output": 12.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -675,7 +675,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-11-30T08:10:12Z",
+      "last_seen_at": "2026-12-01T01:54:43Z",
       "missing_since": null,
       "source_keys": [
         "xai-models",
@@ -684,23 +684,23 @@
         "xai-retirement-2026-05"
       ],
       "source_urls": [
-        "https://docs.x.ai/developers/advanced-api-usage/prompt-caching/best-practices",
-        "https://docs.x.ai/developers/migration/may-15-retirement",
-        "https://docs.x.ai/developers/models",
-        "https://docs.x.ai/developers/pricing"
+        "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
+        "https://docs.grok.com/developers/migration/may-15-retirement",
+        "https://docs.grok.com/developers/models",
+        "https://docs.grok.com/developers/pricing"
       ],
       "source_hashes": {
-        "xai-models": "a03b55bf23eb0a05b7254870947f4f037237167063a614497bb7c46a5a82f4ed",
-        "xai-retirement-2026-05": "a33f459c82d7e11a867e41f4e5d0af16e0875ab9256c26ba566cc0efe16b1903",
-        "xai-pricing": "358859a64acde28bf802973dd43b43aa92783883bf28707487f0ca504b4989ce",
-        "xai-prompt-caching-best-practices": "77caf5b591d767558cbe95dac4b7fd0b102715253a4628905344c06749cee6ff"
+        "xai-models": "d62c704396d6741b0e921c0415cac7865769952ce0a2bd5179ac5c73ed2c8b39",
+        "xai-retirement-2026-05": "b29795e668257ef10b75591a5503ec5f91ae2fa3859bd1ef3e66b520ad0b76ab",
+        "xai-pricing": "02437a90018b52f53cbafcaf2ddbb4c296906892222d3e39db5d25e1dd3b60f9",
+        "xai-prompt-caching-best-practices": "68048270827fc312d8ea8f4677d944c6decdd644fbdd862bac274da6f7c0c5cc"
       },
-      "semantic_verified_at": "2026-11-30T08:10:12Z",
-      "semantic_source_url": "https://docs.x.ai/developers/models/grok-4.7",
-      "semantic_hash": "45f7104085a21283b9e6890b1654a6d57b700d405f6dea674df45cac6ca2e27c",
+      "semantic_verified_at": "2026-12-01T01:54:43Z",
+      "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.7",
+      "semantic_hash": "9f438aa369174a5a81789e93e6d440f2bb9ce003df2a0f7bafe1b9042afcafb4",
       "semantic_error": null,
       "facts": {
-        "source_url": "https://docs.x.ai/developers/models/grok-4.7",
+        "source_url": "https://docs.grok.com/developers/models/grok-4.7",
         "context_window_tokens": 500000,
         "modalities_raw": "Text, Image Text",
         "capabilities": {
@@ -722,7 +722,7 @@
             "cached_input": 1.0,
             "output": 12.0
           },
-          "source_url": "https://docs.x.ai/developers/pricing"
+          "source_url": "https://docs.grok.com/developers/pricing"
         },
         "batch_api": true,
         "reasoning": {
@@ -736,7 +736,7 @@
           "default": "high"
         },
         "knowledge_cutoff": "2026-05",
-        "knowledge_cutoff_source_url": "https://docs.x.ai/developers/models"
+        "knowledge_cutoff_source_url": "https://docs.grok.com/developers/models"
       },
       "notes": [
         "Automatically discovered from official provider documentation.",
