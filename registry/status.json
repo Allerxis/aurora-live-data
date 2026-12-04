@@ -1,7 +1,7 @@
 {
   "schema_version": "0.19.0",
   "service": "Aurora Live Data",
-  "generated_at": "2026-12-03T15:01:42Z",
+  "generated_at": "2026-12-04T13:25:38Z",
   "healthy": true,
   "sources_total": 21,
   "sources_reachable": 21,
