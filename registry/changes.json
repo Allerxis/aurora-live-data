@@ -1,7 +1,27 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-05T07:38:22Z",
+  "generated_at": "2026-12-05T20:24:51Z",
   "changes": [
+    {
+      "observed_at": "2026-12-05T20:24:51Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "91272501e3062a593f95911bf1824ba9426ec94c618fe05e673c71ae8ed7fbb0",
+      "new_hash": "631bb6723e701547c9fd92ff142bf029fe088c6ca3d6e054b899ef6fc9b5f22b",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-05T20:24:51Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "f64da204d9ef05576773caca57895a09fa7084aecc3d017e63e80d93c9c8cf86",
+      "new_hash": "631bb6723e701547c9fd92ff142bf029fe088c6ca3d6e054b899ef6fc9b5f22b",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-05T07:38:22Z",
       "entity_type": "source",
@@ -9981,26 +10001,6 @@
       "new_hash": "38bdce7545e0e2d35dd7a831780787fb305ba62a63355b96483e236e0261eece",
       "source_url": "https://platform.claude.com/docs/en/models/overview",
       "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-07T05:54:52Z",
-      "entity_type": "source",
-      "entity_key": "openai-models",
-      "change_type": "content_changed",
-      "previous_hash": "908cdd9dae4f4ac93c3ed7329192ed1d0760712cbd1c2aec0a4ff620f4076d7e",
-      "new_hash": "035baa5ea56e19dc0bf841fd8627b80d92812921d210607d95acde5a05404baa",
-      "source_url": "https://developers.openai.com/api/docs/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-06T18:19:33Z",
-      "entity_type": "model_candidate",
-      "entity_key": "mistral:mistral-large-4",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
     }
   ]
 }
