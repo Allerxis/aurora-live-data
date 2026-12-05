@@ -1,7 +1,57 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-04T13:25:38Z",
+  "generated_at": "2026-12-05T07:38:22Z",
   "changes": [
+    {
+      "observed_at": "2026-12-05T07:38:22Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "97d1cb0fdc02a8b175352ac75b76eab103510e6c7059c9f9411d722e9c039d82",
+      "new_hash": "6240320bb19f3a8bb50a1d1058df329e1ea741f9cfe6e7aea557e0fd3a95be43",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-05T07:38:22Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "ef720a0001b40008df0e62fc438d183d87b1e27fd640055d023919abdcbe5b0c",
+      "new_hash": "9a0183bff81f5a88d7ce76b849937486a716900764b63421df52c71bab4f0e7b",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-05T07:38:22Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "631bb6723e701547c9fd92ff142bf029fe088c6ca3d6e054b899ef6fc9b5f22b",
+      "new_hash": "91272501e3062a593f95911bf1824ba9426ec94c618fe05e673c71ae8ed7fbb0",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-05T07:38:22Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "631bb6723e701547c9fd92ff142bf029fe088c6ca3d6e054b899ef6fc9b5f22b",
+      "new_hash": "f64da204d9ef05576773caca57895a09fa7084aecc3d017e63e80d93c9c8cf86",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-05T07:38:22Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "95442140044c27458eefb9a6988960bb6cf1e6e341ae0512861168f43fa7584e",
+      "new_hash": "5b448127f350e5d89ce8fda63c84ebf6d5738572ba0e6082b4049a80cdd6d186",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-04T13:25:38Z",
       "entity_type": "source",
@@ -9951,56 +10001,6 @@
       "new_hash": null,
       "source_url": null,
       "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-06T18:19:33Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:mistral-large-4",
-      "change_type": "semantic_verified",
-      "previous_hash": null,
-      "new_hash": "efaaaa3e404dff56ac294dfb1a134f389b8862c994ee2924c55df95d4caca330",
-      "source_url": "https://docs.mistral.ai/models/mistral-large-4-0",
-      "summary": "Deterministic facts were verified from the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-06T18:19:33Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-omni-flash-preview",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-06T18:19:33Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-nano-banana-2.1",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-06T18:19:33Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-nano-banana-2.1",
-      "change_type": "semantic_verified",
-      "previous_hash": null,
-      "new_hash": "680ad0695ee404ee98e64d866cbaebc28646914060609610bacef41eb4dec9a0",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1",
-      "summary": "Deterministic facts were verified from the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-06T18:19:33Z",
-      "entity_type": "source",
-      "entity_key": "openai-prompt-engineering",
-      "change_type": "content_changed",
-      "previous_hash": "4c0945f663493d26387fae69d53e0f2dfab3312841284d385958c7349aea4607",
-      "new_hash": "abd7ea279d5e9cea0de5e6fa06f90f78aba4928f460e19a29d3578703a9411fe",
-      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "summary": "Normalized official-source content changed."
     }
   ]
 }
