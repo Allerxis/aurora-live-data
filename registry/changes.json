@@ -1,7 +1,27 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-06T07:25:15Z",
+  "generated_at": "2026-12-06T20:26:20Z",
   "changes": [
+    {
+      "observed_at": "2026-12-06T20:26:20Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "631bb6723e701547c9fd92ff142bf029fe088c6ca3d6e054b899ef6fc9b5f22b",
+      "new_hash": "7472d8b7352fea8622fd871a8f41f2decc00954e15856897ed9cec8b478400b2",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-06T20:26:20Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "631bb6723e701547c9fd92ff142bf029fe088c6ca3d6e054b899ef6fc9b5f22b",
+      "new_hash": "a0b92bda27a646b652f643037b8e76fb45ea824d6bf95f39b172e94563452729",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-05T20:24:51Z",
       "entity_type": "source",
@@ -9980,26 +10000,6 @@
       "previous_hash": "118dd11a458ece568889e02f37f36dc14461d0e05eeece5f34b5091cd19c4f9b",
       "new_hash": "f043a1bc22fb167c387c95844eaafd60210546ba4680d5871cdca55dfed27830",
       "source_url": "https://dev.meta.ai/",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-07T05:54:52Z",
-      "entity_type": "source",
-      "entity_key": "google-deprecations",
-      "change_type": "content_changed",
-      "previous_hash": "8f1e692371a5cdb171325e125acebb3d974f6d02bcaa097bbde2e77e48dd6017",
-      "new_hash": "a578afe61f2c787d57ef04cd6a647f3aeb0bfffb06af8f2ab2e9e66cc666c234",
-      "source_url": "https://ai.google.dev/gemini-api/docs/deprecations",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-07T05:54:52Z",
-      "entity_type": "source",
-      "entity_key": "anthropic-models",
-      "change_type": "content_changed",
-      "previous_hash": "69f6bb2f84cfd45d2534c123b506685211584c1a265bb9300a18fb60c85d60aa",
-      "new_hash": "38bdce7545e0e2d35dd7a831780787fb305ba62a63355b96483e236e0261eece",
-      "source_url": "https://platform.claude.com/docs/en/models/overview",
       "summary": "Normalized official-source content changed."
     }
   ]
