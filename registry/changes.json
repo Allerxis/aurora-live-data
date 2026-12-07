@@ -1,7 +1,27 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-06T20:26:20Z",
+  "generated_at": "2026-12-07T07:59:31Z",
   "changes": [
+    {
+      "observed_at": "2026-12-07T07:59:31Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "7472d8b7352fea8622fd871a8f41f2decc00954e15856897ed9cec8b478400b2",
+      "new_hash": "c2ea41094f41a619444337a4891ef1a03eb044deacf67adaa0ea0163fabfd6d5",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-07T07:59:31Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "a0b92bda27a646b652f643037b8e76fb45ea824d6bf95f39b172e94563452729",
+      "new_hash": "f55e6ded0a06eef55522f1d5d26ce11e6e1a257bbc001d7f9c654c451b4f9f47",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-06T20:26:20Z",
       "entity_type": "source",
@@ -9980,26 +10000,6 @@
       "previous_hash": "abd7ea279d5e9cea0de5e6fa06f90f78aba4928f460e19a29d3578703a9411fe",
       "new_hash": "8b34e648ab1690846149bdaeab4d73e93c12c3717a7d871e3e6fbe3e5b4a6282",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-07T05:54:52Z",
-      "entity_type": "source",
-      "entity_key": "openai-models-all",
-      "change_type": "content_changed",
-      "previous_hash": "419c97e0efb4298ce1cd59c995678ac00f568e8dd6a9af7a558fda8812905746",
-      "new_hash": "44474bdc8b36f61e65a318cde412f32ae7b28a80b49e719ab0fba80a53e428aa",
-      "source_url": "https://developers.openai.com/api/docs/models/all",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-07T05:54:52Z",
-      "entity_type": "source",
-      "entity_key": "meta-llama-docs",
-      "change_type": "content_changed",
-      "previous_hash": "118dd11a458ece568889e02f37f36dc14461d0e05eeece5f34b5091cd19c4f9b",
-      "new_hash": "f043a1bc22fb167c387c95844eaafd60210546ba4680d5871cdca55dfed27830",
-      "source_url": "https://dev.meta.ai/",
       "summary": "Normalized official-source content changed."
     }
   ]
