@@ -1,7 +1,117 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-08T01:55:53Z",
+  "generated_at": "2026-12-08T23:30:18Z",
   "changes": [
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "model_candidate",
+      "entity_key": "mistral:codestral-2501",
+      "change_type": "candidate_reappeared",
+      "previous_hash": null,
+      "new_hash": null,
+      "source_url": null,
+      "summary": "A previously missing model candidate reappeared in official sources."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "mistral-prompting",
+      "change_type": "content_changed",
+      "previous_hash": "cf6f75c6537d0b40b4b2d5ae7b5cec7fa8ede613767222f7f26cc6c639c214ab",
+      "new_hash": "a173c3b682766441c039dfa986e7b38a805e52703ff11f2eb0149b652bcda91a",
+      "source_url": "https://docs.mistral.ai/inference/prompting",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "6240320bb19f3a8bb50a1d1058df329e1ea741f9cfe6e7aea557e0fd3a95be43",
+      "new_hash": "159e82910104fc7be9869c7bdd38aef5a4bb40d739d0f345f34216af46936055",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "mistral-labs",
+      "change_type": "content_changed",
+      "previous_hash": "e64bf5d0b47c57c8ac8b35f71f1fa6ecfe9be463b24c89e75a1010eeb49ce492",
+      "new_hash": "c389d923f8de518fbb5387b078b1682a021dc0522261fb4bebbd3f44a3da6efa",
+      "source_url": "https://docs.mistral.ai/inference/labs",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "mistral-lifecycle",
+      "change_type": "content_changed",
+      "previous_hash": "358ec9df4265481212debbd14028f4446c1a4e3ecd23b6367eb9f47863ca92cf",
+      "new_hash": "ae85e5caeaf51e5058b0324af16b0094e4220a8e4094ded8f3710c07c04c41dd",
+      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "mistral-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "0005a52637948aa55f1704aac08199fa565366c48da86c998861785c7be94ffd",
+      "new_hash": "17aa1b92c63060648a722c13bcab829ea5500e2248e8053b82a2cddaa567180b",
+      "source_url": "https://docs.mistral.ai/inference/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "9a0183bff81f5a88d7ce76b849937486a716900764b63421df52c71bab4f0e7b",
+      "new_hash": "b430570df51d87d9f4fe62ad7ff4d46a8da47e6ac1b207d9a7024ac347b04231",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "c5adb9a81001f95a6216c3793c4f547ba568cb19b524b1087ea1e700868cd513",
+      "new_hash": "a6d9aef7bc041a83ccaba2e86c2c0e4e7212ca67615e6413714c066cb66d1de9",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "c5adb9a81001f95a6216c3793c4f547ba568cb19b524b1087ea1e700868cd513",
+      "new_hash": "a6d9aef7bc041a83ccaba2e86c2c0e4e7212ca67615e6413714c066cb66d1de9",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "mistral-models",
+      "change_type": "content_changed",
+      "previous_hash": "9b6a983726cedce658946b1a0310738a1551d5d143d6868c30e9da88874bb306",
+      "new_hash": "4cbbdfb339ba92fa84388570013bd6f0534116ea816a05582e2714233dc98241",
+      "source_url": "https://docs.mistral.ai/models",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-08T23:30:18Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "5b448127f350e5d89ce8fda63c84ebf6d5738572ba0e6082b4049a80cdd6d186",
+      "new_hash": "d18011d90c211ce482fe2695cfcb313ca34e8121815ac0b2c9021a6da50e1f0c",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-08T01:55:53Z",
       "entity_type": "source",
@@ -9891,116 +10001,6 @@
       "new_hash": "7f8c307cba0eb629b59f680892d5e2866187f4e945c7e09c1285a1e7cc693606",
       "source_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
       "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:mistral-large-4",
-      "change_type": "semantic_changed",
-      "previous_hash": "efaaaa3e404dff56ac294dfb1a134f389b8862c994ee2924c55df95d4caca330",
-      "new_hash": "7dd46a2d8e8e254f754a352947aa2c142cd2328222d374a29ac7460cdc5af652",
-      "source_url": "https://docs.mistral.ai/models/mistral-large-4-0",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:mistral-large-2512",
-      "change_type": "semantic_changed",
-      "previous_hash": "bd07b9ad10dd355d3fd149a53f222b15a743b6481df9fdb29be10cad7e39e66f",
-      "new_hash": "cd861c440d614bcf9cce373a65f0c7600cf950e95d7b57f358048b04e622ca4d",
-      "source_url": "https://docs.mistral.ai/models/mistral-large-3-25-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:mistral-embed-2312",
-      "change_type": "semantic_changed",
-      "previous_hash": "cdc34495f3deafd8eab44ba68fb19282ce28aed2601dd446b15e816a1ae2dac8",
-      "new_hash": "934db9e7103607a409ac592d4f5cff04e84315c945fd1080092ad9f5ef06c241",
-      "source_url": "https://docs.mistral.ai/models/mistral-embed-23-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:ministral-8b-2512",
-      "change_type": "semantic_changed",
-      "previous_hash": "3bb727eadd8103432e963309949c2c10500dc0ee341bf8b127065094bb1dcd25",
-      "new_hash": "5173f5c234435fe70f9e901eaee22a98fb0b186d008ee1e470538a65b943961e",
-      "source_url": "https://docs.mistral.ai/models/ministral-3-8b-25-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:ministral-3b-2512",
-      "change_type": "semantic_changed",
-      "previous_hash": "8eb12feabee21b89be7c53560b3ca4ab6ae72f3cd6aa20080e9441b65cd0fbdd",
-      "new_hash": "f843fa5be34aebd08d00d4a9588e481130e2c3a970076d23f9dd91971dda5c36",
-      "source_url": "https://docs.mistral.ai/models/ministral-3-3b-25-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:ministral-14b-2512",
-      "change_type": "semantic_changed",
-      "previous_hash": "dbf131a9191abe8f41f266be73bdaf76657fe80d2652e2fb34d860c78e68a0d8",
-      "new_hash": "d072cae701e1fe95b18d72ccfbb35aec8d3088bb7d047d0446f9ed3418551a7c",
-      "source_url": "https://docs.mistral.ai/models/ministral-3-14b-25-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:codestral-embed-2505",
-      "change_type": "semantic_changed",
-      "previous_hash": "0405eafe5c8ae7369a8ec0110767cb703750f553cda91b7067d9e31377329f2f",
-      "new_hash": "3bfbc5280b13c20c6a1ee4aec47ff5662dbd37895b802fd38b7b4b72cd0b6617",
-      "source_url": "https://docs.mistral.ai/models/codestral-embed-25-05",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:codestral-2508",
-      "change_type": "semantic_changed",
-      "previous_hash": "d78acc6a20dff9d01541ebd4cc2e7cceba740f45be3cc575d9a032373b936d91",
-      "new_hash": "db1df392789ec71363486bc63597306f608eb2d331b8d14358aeee918c3baba9",
-      "source_url": "https://docs.mistral.ai/models/codestral-25-08",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_candidate",
-      "entity_key": "anthropic:claude-haiku-4-5",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_candidate",
-      "entity_key": "anthropic:claude-haiku-5-5",
-      "change_type": "candidate_discovered",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "A model identifier/name was newly discovered in an official source."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-haiku-5-5",
-      "change_type": "semantic_verified",
-      "previous_hash": null,
-      "new_hash": "0414a60647195f512473baaa00345192604d6963a7672e8905197d1c11e3a8b1",
-      "source_url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
-      "summary": "Deterministic facts were verified from the official Anthropic model detail page."
     }
   ]
 }
