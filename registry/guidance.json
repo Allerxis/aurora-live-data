@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T23:30:18Z",
+  "generated_at": "2026-12-09T11:12:42Z",
   "purpose": "Source-anchored prompt-engineering guidance. A rule is current only while deterministic evidence patterns remain present in the tracked official source.",
   "trust_model": {
     "verified_official_guidance": "All configured evidence patterns matched the current official source.",
@@ -46,7 +46,7 @@
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
       "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "examples are one of the most reliable",
         "3.?5 examples"
@@ -86,7 +86,7 @@
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
       "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "XML tags help Claude",
         "consistent.*descriptive tag"
@@ -187,7 +187,7 @@
       "source_url": "https://docs.mistral.ai/inference/prompting",
       "source_hash": "a173c3b682766441c039dfa986e7b38a805e52703ff11f2eb0149b652bcda91a",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "system prompt.*beginning of the conversation",
         "user prompt.*specific context or instructions"
@@ -207,7 +207,7 @@
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
       "source_hash": "159e82910104fc7be9869c7bdd38aef5a4bb40d739d0f345f34216af46936055",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "developer messages are instructions",
         "prioritized ahead of.*user messages"
@@ -227,7 +227,7 @@
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
       "source_hash": "159e82910104fc7be9869c7bdd38aef5a4bb40d739d0f345f34216af46936055",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "Markdown headers and lists",
         "XML tags.*delineate"
@@ -248,7 +248,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "fbc39ce58ea1b6fe9591bd66f780318a1fe38a19e15138164ac9f15352abc2f0",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "Never modify earlier messages",
         "Only append new"
@@ -269,7 +269,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "fbc39ce58ea1b6fe9591bd66f780318a1fe38a19e15138164ac9f15352abc2f0",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-08T23:30:18Z",
+      "verified_at": "2026-12-09T11:12:42Z",
       "evidence_patterns": [
         "Front-load static content",
         "system prompts.*few-shot examples.*reference documents"

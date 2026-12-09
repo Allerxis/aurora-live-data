@@ -1,7 +1,37 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-08T23:30:18Z",
+  "generated_at": "2026-12-09T11:12:42Z",
   "changes": [
+    {
+      "observed_at": "2026-12-09T11:12:42Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "a6d9aef7bc041a83ccaba2e86c2c0e4e7212ca67615e6413714c066cb66d1de9",
+      "new_hash": "b2a9ca871bbdcf4af0ccc9ac081eb0fdb642ef8fc736b6e7e3d0318197bd85a4",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-09T11:12:42Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "a6d9aef7bc041a83ccaba2e86c2c0e4e7212ca67615e6413714c066cb66d1de9",
+      "new_hash": "a7f20e35c787d13e9d4d9bfffd5b35143a80b6c60c78f6652898efc66491958a",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-09T11:12:42Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-models",
+      "change_type": "content_changed",
+      "previous_hash": "f1d62f3511f80b3426c034837a6667aa22cebf31c1e02ee9bd1ae21cd6ff15a7",
+      "new_hash": "d99b0c379f65b72d964d7381ce3030cfcf005947be8249df3aea257df89d775d",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-08T23:30:18Z",
       "entity_type": "model_candidate",
@@ -9971,36 +10001,6 @@
       "new_hash": "4f0cb9e7014706cd6096049160e5c228363abbc7fa6f37b766318d4bc43eeeae",
       "source_url": "https://platform.claude.com/docs/en/models/overview",
       "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:voxtral-small-2507",
-      "change_type": "semantic_changed",
-      "previous_hash": "99f2524eb3386068e825d20bc6dcb1ec986787236fef7292ae4673e953940c42",
-      "new_hash": "22636457729647df8e4f237bf8acb05c9edabdc082fb54700a60b6471c601863",
-      "source_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:mistral-small-2603",
-      "change_type": "semantic_changed",
-      "previous_hash": "2a8cc046a5d8b50b1a5c210eeb2320d61e19e7f182697d09c8a6803558a259fe",
-      "new_hash": "a9be1f1f884da2038bba3bf9906ea9a2b8b604d7842a4d73a915d7332c3f1e81",
-      "source_url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-07T18:56:09Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:mistral-medium-3-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "04baf97c3f1908898b7665f01a3000b0129b7ae5947facf2eada19232136305d",
-      "new_hash": "7f8c307cba0eb629b59f680892d5e2866187f4e945c7e09c1285a1e7cc693606",
-      "source_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
     }
   ]
 }
