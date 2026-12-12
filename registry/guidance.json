@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-11T05:49:13Z",
+  "generated_at": "2026-12-12T05:50:01Z",
   "purpose": "Source-anchored prompt-engineering guidance. A rule is current only while deterministic evidence patterns remain present in the tracked official source.",
   "trust_model": {
     "verified_official_guidance": "All configured evidence patterns matched the current official source.",
@@ -46,7 +46,7 @@
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
       "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "examples are one of the most reliable",
         "3.?5 examples"
@@ -86,7 +86,7 @@
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
       "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "XML tags help Claude",
         "consistent.*descriptive tag"
@@ -185,9 +185,9 @@
       "guidance": "Use the system prompt for general context and behavioral instructions, and the user prompt for task-specific context or instructions.",
       "source_key": "mistral-prompting",
       "source_url": "https://docs.mistral.ai/inference/prompting",
-      "source_hash": "b1f97209649e088afe3c7d8166676658dad0be4592592cdb793935649d082196",
+      "source_hash": "51d123e01ebe3fdf4cd0a36fb36fd4a171a0082782f963a62cb570ed4522b1f4",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "system prompt.*beginning of the conversation",
         "user prompt.*specific context or instructions"
@@ -205,9 +205,9 @@
       "guidance": "Place stable application rules in developer/instructions-level content and keep end-user task input in user/input content; higher-authority developer instructions take precedence over user instructions.",
       "source_key": "openai-prompt-engineering",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "source_hash": "658c10fb9b41a63a1858471dae147760b64e2886080b3885572b8d0435f979f6",
+      "source_hash": "c17cfb324c3d0691eb94a07ab4938d431e3cb7a53967a34a524595220f736066",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "developer messages are instructions",
         "prioritized ahead of.*user messages"
@@ -225,9 +225,9 @@
       "guidance": "Use clear Markdown structure and/or XML-style tags to separate instructions from supporting context and other logical prompt sections.",
       "source_key": "openai-prompt-engineering",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "source_hash": "658c10fb9b41a63a1858471dae147760b64e2886080b3885572b8d0435f979f6",
+      "source_hash": "c17cfb324c3d0691eb94a07ab4938d431e3cb7a53967a34a524595220f736066",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "Markdown headers and lists",
         "XML tags.*delineate"
@@ -248,7 +248,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "Never modify earlier messages",
         "Only append new"
@@ -269,7 +269,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-11T05:49:13Z",
+      "verified_at": "2026-12-12T05:50:01Z",
       "evidence_patterns": [
         "Front-load static content",
         "system prompts.*few-shot examples.*reference documents"

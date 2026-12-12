@@ -1,7 +1,7 @@
 {
   "schema_version": "0.19.0",
   "provider": "xai",
-  "generated_at": "2026-12-11T05:49:13Z",
+  "generated_at": "2026-12-12T05:50:01Z",
   "semantics": {
     "present_in_current_sources": "True means the deterministic discovery adapter found this candidate during the current refresh. It does not by itself prove API availability or product availability.",
     "verification_state": "verified_official_detail means facts were parsed during this refresh from a matching official model detail page. verified_official_detail_stale preserves previously verified facts but they must be revalidated before being treated as current."
@@ -24,7 +24,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -56,7 +56,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-10T02:56:41Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-models",
@@ -100,7 +100,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -138,7 +138,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -176,7 +176,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -214,7 +214,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -252,7 +252,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -284,7 +284,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -295,7 +295,7 @@
       "source_hashes": {
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-non-reasoning",
       "semantic_hash": "fc6bfce66af6888ea6a2a3276be0193be9079d9f9a64367315377e6dac6a4caa",
       "semantic_error": null,
@@ -337,7 +337,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -348,7 +348,7 @@
       "source_hashes": {
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning",
       "semantic_hash": "6784be7dace48610a0124c17a2e032af65ad059090116a2a1d51c2de57b79943",
       "semantic_error": null,
@@ -390,7 +390,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -401,7 +401,7 @@
       "source_hashes": {
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-multi-agent-0309",
       "semantic_hash": "b060fd2eda45f7473f39f25ac19e243af0d6d0ca4c071dc6cea550874a16e980",
       "semantic_error": null,
@@ -443,7 +443,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -454,7 +454,7 @@
       "source_hashes": {
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.3",
       "semantic_hash": "a2202f8d3beb219168ebebd853f7b78142c2e57775ea52ae0fc54bb0d72e2f78",
       "semantic_error": null,
@@ -506,7 +506,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -517,7 +517,7 @@
       "source_hashes": {
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.5",
       "semantic_hash": "c219e9957dfbc074ecbc806e8c9c0ceeda68356818fc601588072f836539d4be",
       "semantic_error": null,
@@ -569,7 +569,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -580,7 +580,7 @@
       "source_hashes": {
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.6",
       "semantic_hash": "425d93af26dfc7b6bec4db42d7ead27321076228831c365946ae2beac20b1f5f",
       "semantic_error": null,
@@ -632,7 +632,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-11T05:49:13Z",
+      "last_seen_at": "2026-12-12T05:50:01Z",
       "missing_since": null,
       "source_keys": [
         "xai-models",
@@ -652,7 +652,7 @@
         "xai-pricing": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8",
         "xai-prompt-caching-best-practices": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7"
       },
-      "semantic_verified_at": "2026-12-11T05:49:13Z",
+      "semantic_verified_at": "2026-12-12T05:50:01Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.7",
       "semantic_hash": "55501d50aa8814313f212686a3afa8be13cef3c6ce858a110c7b31cecd318cf6",
       "semantic_error": null,
