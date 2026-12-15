@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T03:44:39Z",
+  "generated_at": "2026-12-15T10:01:27Z",
   "purpose": "Source-anchored prompt-engineering guidance. A rule is current only while deterministic evidence patterns remain present in the tracked official source.",
   "trust_model": {
     "verified_official_guidance": "All configured evidence patterns matched the current official source.",
@@ -24,7 +24,7 @@
       "guidance": "Use clear, explicit instructions and state the desired output format and constraints directly.",
       "source_key": "anthropic-prompting-best-practices",
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
+      "source_hash": "a8deccac60a1ecfa3ea1223409f51efaf1c64e57c20a3786367d673fad5f24bc",
       "verification_state": "verified_official_guidance_stale",
       "verified_at": "2026-10-21T17:08:21Z",
       "evidence_patterns": [
@@ -44,9 +44,9 @@
       "guidance": "Use relevant, diverse and structured examples when examples materially constrain behavior; Anthropic currently recommends 3–5 examples for best results.",
       "source_key": "anthropic-prompting-best-practices",
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
+      "source_hash": "a8deccac60a1ecfa3ea1223409f51efaf1c64e57c20a3786367d673fad5f24bc",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "examples are one of the most reliable",
         "3.?5 examples"
@@ -64,7 +64,7 @@
       "guidance": "For long-context Claude prompts, place long documents/data before the query and place the specific request near the end.",
       "source_key": "anthropic-prompting-best-practices",
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
+      "source_hash": "a8deccac60a1ecfa3ea1223409f51efaf1c64e57c20a3786367d673fad5f24bc",
       "verification_state": "verified_official_guidance_stale",
       "verified_at": "2026-10-21T17:08:21Z",
       "evidence_patterns": [
@@ -84,9 +84,9 @@
       "guidance": "For complex Claude prompts, use consistent descriptive XML tags to separate instructions, context, examples and variable inputs.",
       "source_key": "anthropic-prompting-best-practices",
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "source_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
+      "source_hash": "a8deccac60a1ecfa3ea1223409f51efaf1c64e57c20a3786367d673fad5f24bc",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "XML tags help Claude",
         "consistent.*descriptive tag"
@@ -187,7 +187,7 @@
       "source_url": "https://docs.mistral.ai/inference/prompting",
       "source_hash": "51d123e01ebe3fdf4cd0a36fb36fd4a171a0082782f963a62cb570ed4522b1f4",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "system prompt.*beginning of the conversation",
         "user prompt.*specific context or instructions"
@@ -205,9 +205,9 @@
       "guidance": "Place stable application rules in developer/instructions-level content and keep end-user task input in user/input content; higher-authority developer instructions take precedence over user instructions.",
       "source_key": "openai-prompt-engineering",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "source_hash": "c17cfb324c3d0691eb94a07ab4938d431e3cb7a53967a34a524595220f736066",
+      "source_hash": "f710224c78c83858d0c43f44a89a794d502ee839e352d62aff4e99d790df7a39",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "developer messages are instructions",
         "prioritized ahead of.*user messages"
@@ -225,9 +225,9 @@
       "guidance": "Use clear Markdown structure and/or XML-style tags to separate instructions from supporting context and other logical prompt sections.",
       "source_key": "openai-prompt-engineering",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "source_hash": "c17cfb324c3d0691eb94a07ab4938d431e3cb7a53967a34a524595220f736066",
+      "source_hash": "f710224c78c83858d0c43f44a89a794d502ee839e352d62aff4e99d790df7a39",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "Markdown headers and lists",
         "XML tags.*delineate"
@@ -248,7 +248,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "Never modify earlier messages",
         "Only append new"
@@ -269,7 +269,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-14T03:44:39Z",
+      "verified_at": "2026-12-15T10:01:27Z",
       "evidence_patterns": [
         "Front-load static content",
         "system prompts.*few-shot examples.*reference documents"

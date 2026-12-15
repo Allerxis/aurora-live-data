@@ -1,7 +1,47 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-14T03:44:39Z",
+  "generated_at": "2026-12-15T10:01:27Z",
   "changes": [
+    {
+      "observed_at": "2026-12-15T10:01:27Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-prompting-best-practices",
+      "change_type": "content_changed",
+      "previous_hash": "666f5c012f3e9872d8de86109be56772baea07596263b75119bd83b192831d71",
+      "new_hash": "a8deccac60a1ecfa3ea1223409f51efaf1c64e57c20a3786367d673fad5f24bc",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-15T10:01:27Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "c17cfb324c3d0691eb94a07ab4938d431e3cb7a53967a34a524595220f736066",
+      "new_hash": "f710224c78c83858d0c43f44a89a794d502ee839e352d62aff4e99d790df7a39",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-15T10:01:27Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "82e0e9d68c08f446ee03e4a172569da7b4ebb176784297ff466760b341f6bcb9",
+      "new_hash": "ac4522cfc854737a02aba680b4981e9db85fefc79f210e77d8e83410a951e0bc",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-15T10:01:27Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "0d8dcb23405a5e372ea5fd1d321c1301b762165b08c11f8a25c1436d127715d5",
+      "new_hash": "58864500a588fc05a30eb4d07c233720f3eb8e27deb56677d28a1acae3fb40e2",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-12T05:50:01Z",
       "entity_type": "model_candidate",
@@ -9961,46 +10001,6 @@
       "new_hash": "8963641c191ce36184376b20b165a336382af81f81a2d9e41e5265bea541355f",
       "source_url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
       "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-fable-5-1",
-      "change_type": "semantic_changed",
-      "previous_hash": "bbcf5103f938bd0fdcec7d0cafe7431116dc4622a93c301ffc88ee8166d59486",
-      "new_hash": "c98efb670469aeaaf6cac856d1321cc56d5cc6bd8098464a80b3936e094a71b0",
-      "source_url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-fable-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "04457c7f7e76b340013cc4db95ad596cebc57582d3da69a9efe77938a44a647b",
-      "new_hash": "eb29e05eeb3b75d7be3f581c2d7bfca63f0c10404d940cbb0db8bbe79c7312a9",
-      "source_url": "https://platform.claude.com/docs/en/models/fable-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "source",
-      "entity_key": "mistral-pricing",
-      "change_type": "content_changed",
-      "previous_hash": "3de6ec7bc408d99de87e480a49ca1ef1eaa057f8bfd655c0f1249778a28a6c20",
-      "new_hash": "6340d76f4778786b615651e784de408a0327d7186fffa7f15a185ee35c9387f2",
-      "source_url": "https://docs.mistral.ai/inference/pricing",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "source",
-      "entity_key": "anthropic-deprecations",
-      "change_type": "content_changed",
-      "previous_hash": "1eaec68e7564d4f872e3d2849e6e9e29a9478a396908b5a0b08a16ac4e5bd0ca",
-      "new_hash": "95c9ff8ee7d7e5363c1f80412637ac67730b6d4f7e38e5c30ca479c13583dfc9",
-      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "summary": "Normalized official-source content changed."
     }
   ]
 }
