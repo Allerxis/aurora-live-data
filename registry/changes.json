@@ -1,7 +1,67 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-15T10:01:27Z",
+  "generated_at": "2026-12-16T05:54:19Z",
   "changes": [
+    {
+      "observed_at": "2026-12-16T05:54:19Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-prompting-best-practices",
+      "change_type": "content_changed",
+      "previous_hash": "a8deccac60a1ecfa3ea1223409f51efaf1c64e57c20a3786367d673fad5f24bc",
+      "new_hash": "b13d7288b2e2dfd8b64e21954d76ad4cf7c5336887a90f4032791438a4fe5134",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T05:54:19Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "f710224c78c83858d0c43f44a89a794d502ee839e352d62aff4e99d790df7a39",
+      "new_hash": "8282cc083e14f3240dc791233b5b758b55e8f22a0c69cbd79d833228fcfe84e3",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T05:54:19Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "ac4522cfc854737a02aba680b4981e9db85fefc79f210e77d8e83410a951e0bc",
+      "new_hash": "dc2b7b123ac88955bd8db6a094a85c716e3115da0b07a9b88da0e004cbabad4e",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T05:54:19Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "6d95f74b9248ec543fbe1764e89d8acc1545a2bd112dc12f8a987d7db2c81019",
+      "new_hash": "ab36804d4d78b3ca4cd45af4e3e69c4c57a29943c1b279e04b118b5786982f82",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T05:54:19Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "6d95f74b9248ec543fbe1764e89d8acc1545a2bd112dc12f8a987d7db2c81019",
+      "new_hash": "0b5063489a0abfa6a1ba6b7bd82b8ed5d52cb9ee660afcfac36c079fdb053574",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T05:54:19Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "58864500a588fc05a30eb4d07c233720f3eb8e27deb56677d28a1acae3fb40e2",
+      "new_hash": "a2c4a32d38c66bf722964a25736794fce1adee40a04586077ef2e574bdabb56b",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-15T10:01:27Z",
       "entity_type": "source",
@@ -9940,66 +10000,6 @@
       "previous_hash": "782f6473353ec2c38f0580c47bf8be8b65e1aa8d756134ae24686a7e3e32af95",
       "new_hash": "d1b0a21ea078174463b15a47a4ad806d6905edb62650d0a03eb858b2bd6ac4c1",
       "source_url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-opus-4-6",
-      "change_type": "semantic_changed",
-      "previous_hash": "680ba82e7bbdcea8a6df16d16ed77fc62af177b0e7180e5a4111f4b3b8ce08b6",
-      "new_hash": "dcbaf8db42390ce4ffd73e982d399341f6f3bc23b4f45793c91d1c6d8969eca5",
-      "source_url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-opus-4-5-20251101",
-      "change_type": "semantic_changed",
-      "previous_hash": "2cc5ec494bb11a7710751516439273c1030ee73ee1fc242d413e8ecbf9459cc2",
-      "new_hash": "a4cdd28861d7c63d0f1899da44d5e3fa30e829cd4d08575dd15bb450239adbd2",
-      "source_url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-mythos-5-1",
-      "change_type": "semantic_changed",
-      "previous_hash": "1776f076ad34e6af8f040c003404864ed483533794545a7b43db86ce43f18f72",
-      "new_hash": "791cd0a385d0417733199051569567552d00e85c16d96f8281de42d2b33ed3de",
-      "source_url": "https://platform.claude.com/docs/en/models/mythos-5-1/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-mythos-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "42398d6bbb2d00eb32289b58d23f7ee3da057294f1307c3b69e8588889418120",
-      "new_hash": "890543bac4a9cebea6bca2a8e14590ec8250bbbf56b113bd2f522a84edc4eff2",
-      "source_url": "https://platform.claude.com/docs/en/models/mythos-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-haiku-5-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "0414a60647195f512473baaa00345192604d6963a7672e8905197d1c11e3a8b1",
-      "new_hash": "a5f28c05c652ee8a3d8ec42b02d290bd55c2135d292b829ee308a2c2f396d125",
-      "source_url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-haiku-4-5-20251001",
-      "change_type": "semantic_changed",
-      "previous_hash": "e79d604ee83e6903c249cfc43eb3e510d9ac59b339dcf69c91202dc40ffda0c7",
-      "new_hash": "8963641c191ce36184376b20b165a336382af81f81a2d9e41e5265bea541355f",
-      "source_url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
       "summary": "Verified semantic facts changed on the official Anthropic model detail page."
     }
   ]
