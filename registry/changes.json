@@ -1,7 +1,97 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-16T05:54:19Z",
+  "generated_at": "2026-12-16T21:00:05Z",
   "changes": [
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "mistral-prompting",
+      "change_type": "content_changed",
+      "previous_hash": "51d123e01ebe3fdf4cd0a36fb36fd4a171a0082782f963a62cb570ed4522b1f4",
+      "new_hash": "9b512e94a781316458b5d56aa5fb0d0c7aca08bd519d72bd10eee5123dab0d59",
+      "source_url": "https://docs.mistral.ai/inference/prompting",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-prompting-best-practices",
+      "change_type": "content_changed",
+      "previous_hash": "b13d7288b2e2dfd8b64e21954d76ad4cf7c5336887a90f4032791438a4fe5134",
+      "new_hash": "bb6193492b5681d8ebbf0aa988ae1871be279305463fc5de06609801b60f8615",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "mistral-labs",
+      "change_type": "content_changed",
+      "previous_hash": "ea3184681ffc3abe0a74354a9ac4951d492d6bba6e2bb10995459b457ac864f3",
+      "new_hash": "47f98c1803010314d6c64cc2c3695f438fb3c8ca0da8a14c7173d0445eb05721",
+      "source_url": "https://docs.mistral.ai/inference/labs",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "mistral-lifecycle",
+      "change_type": "content_changed",
+      "previous_hash": "1281d0443f6a0839965e2aaccfa364b3314995774a28a708db0cc32ca1991367",
+      "new_hash": "a2d072eddc02041e6ed13bcc73ecbc4d719034857c1432db887e948df21114d5",
+      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "mistral-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "f251c9c7a24da325e99ff75514269655348448456d16bc06158631c698781c09",
+      "new_hash": "666e68136a341709c9761916ccf5872446afb36f3ca6c02d25fabb4d776c45d3",
+      "source_url": "https://docs.mistral.ai/inference/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-deprecations",
+      "change_type": "content_changed",
+      "previous_hash": "ebf4260b07d91d2fc1b5d7753b583626c72efb3fc3bdd734f79a2b7b54ce09de",
+      "new_hash": "bd8eb673d8edc0e0c80a3a9c4e1c1d82e65fbaee392cbcbca5e9870cdba5cfcf",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "0b5063489a0abfa6a1ba6b7bd82b8ed5d52cb9ee660afcfac36c079fdb053574",
+      "new_hash": "ab36804d4d78b3ca4cd45af4e3e69c4c57a29943c1b279e04b118b5786982f82",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "mistral-models",
+      "change_type": "content_changed",
+      "previous_hash": "4ebdcf36f9d2cc884606eec9484bdd5766b87c74f400f1d80a3ae1abb4de3664",
+      "new_hash": "042abb8f8d8f7818c8419549a95d40b42c12eb367c7e34066b1de9e40bd2ebee",
+      "source_url": "https://docs.mistral.ai/models",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-16T21:00:05Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-models",
+      "change_type": "content_changed",
+      "previous_hash": "221a25921c83de52d1756916a0eda179fb59263ad08d8c2a8ca52fbcb62710d8",
+      "new_hash": "e9a79d185e4408e119ade0146bfacf0e3479e6330c79b99817446980995e0752",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-16T05:54:19Z",
       "entity_type": "source",
@@ -9911,96 +10001,6 @@
       "new_hash": "ba6e7b2a72406a147bbe5a621b95fcc71c3eb931954439682132b9d26e515e89",
       "source_url": "https://developers.openai.com/api/docs/models/all",
       "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-24T04:31:53Z",
-      "entity_type": "source",
-      "entity_key": "openai-models",
-      "change_type": "content_changed",
-      "previous_hash": "4ee596dd17bdc9439eeb322990e80feefd459073525376cc2bc52bdf7ca9f315",
-      "new_hash": "5644e28b00132f7a8e5bb6d39f6ab015e8e30a8ab8c84569a2e41255b03c59b3",
-      "source_url": "https://developers.openai.com/api/docs/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-sonnet-5-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "58e480e3e0e79a5f14a075e0a4b38eddb6b84689098dbe1cc897527c46b47f33",
-      "new_hash": "1b2c8d4f57846635deb6d1f8d8214f9d973e891ecc5ec179a56d71014dd4221b",
-      "source_url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-sonnet-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "5ccb9efc106eff79387d87aa8aacd09cb7fa940d943ad03bbdd4bb2d9303512d",
-      "new_hash": "ab15aea819a0a403343685e53aa520750c142550f180c71dfa066b92c753f549",
-      "source_url": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-sonnet-4-6",
-      "change_type": "semantic_changed",
-      "previous_hash": "ea96f654d4470f7b706e00100b97b6e176b8cee864bff444940db89879fbc17b",
-      "new_hash": "b7516ef1be42e8bfc24abdb9158c34e0997d3093ed28539ee45e81eff15f1610",
-      "source_url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-sonnet-4-5-20250929",
-      "change_type": "semantic_changed",
-      "previous_hash": "0da326c76e3d2de6d41ff0a778469d42c803218e85e25955ce1ac11bff000909",
-      "new_hash": "712425e156da9295223b44c9c70146d4ef40044117220fcd8696f55588365219",
-      "source_url": "https://platform.claude.com/docs/en/models/sonnet-4-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-opus-5-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "3a63f02f33a4e71b1df4ae5ba21873300a4b80e0e8bd8b889a934558c1584302",
-      "new_hash": "bfff92c529fcf38b0a250f31b3a6c75f3368de43b3010d82d2aa1b1c73e6d8bd",
-      "source_url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-opus-5",
-      "change_type": "semantic_changed",
-      "previous_hash": "e58676d09b9d82a8fb43697b7f335e211f1ff290ba59ff8abf2c3ecd56d624b5",
-      "new_hash": "95b507df5cb8cb145aec74954f56e97880a77e81a2c9ab27bf5321d387779c4d",
-      "source_url": "https://platform.claude.com/docs/en/models/opus-5/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-opus-4-8",
-      "change_type": "semantic_changed",
-      "previous_hash": "e6ae3f080d4938ec8e555d71456f3986c5ee51c69ca713bffa1a865e38a6b62c",
-      "new_hash": "5c9485ebd3cf36939477968f35de49c32db1f5c42f1afa3a6452c679b5d265db",
-      "source_url": "https://platform.claude.com/docs/en/models/opus-4-8/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
-    },
-    {
-      "observed_at": "2026-10-23T04:44:27Z",
-      "entity_type": "model_semantics",
-      "entity_key": "anthropic:claude-opus-4-7",
-      "change_type": "semantic_changed",
-      "previous_hash": "782f6473353ec2c38f0580c47bf8be8b65e1aa8d756134ae24686a7e3e32af95",
-      "new_hash": "d1b0a21ea078174463b15a47a4ad806d6905edb62650d0a03eb858b2bd6ac4c1",
-      "source_url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
-      "summary": "Verified semantic facts changed on the official Anthropic model detail page."
     }
   ]
 }
