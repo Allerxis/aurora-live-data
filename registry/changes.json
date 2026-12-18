@@ -1,7 +1,77 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-17T17:54:03Z",
+  "generated_at": "2026-12-18T05:13:56Z",
   "changes": [
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-prompting-best-practices",
+      "change_type": "content_changed",
+      "previous_hash": "7bef01c54f901e5e7547c12ec11a8170deeb5ec7d186daf9fc958f5070acd972",
+      "new_hash": "e51ebf38cce8bd78e6fa59a686cbd58c45adf12b49c362b1f3e8306715da7065",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "7768b93b7d5cc433ff3492f364c94b3964cac6fa69ce0e981350724c24f055cd",
+      "new_hash": "3ce78fee2b933953e8e39e4cf117e09fe5a28ac6734fb5b200df812c6c884ee3",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "xai-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "62c356f43b7e28fe0f43ecd46ae982bf1298694f841b442d9e0bfbe87daa85a8",
+      "new_hash": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09",
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "b60284dd1a80dba95446d18cdb1dae974875be40d4e2d5ab79f4d43e73737c19",
+      "new_hash": "c65a4b616e35fb07b161d9906860edefaa6da18b5cb2bc369fe9f5da8d727fd5",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "d184482b3bb61f2adc6f8ee3b1df7824200109d1e45a80e4a8d1fa08b45c7ccb",
+      "new_hash": "c705fea157927c8d375cc3fe88ca9ea2a96a848d61cc83d3b538865c77817f56",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "d184482b3bb61f2adc6f8ee3b1df7824200109d1e45a80e4a8d1fa08b45c7ccb",
+      "new_hash": "c705fea157927c8d375cc3fe88ca9ea2a96a848d61cc83d3b538865c77817f56",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T05:13:56Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "41b40e83ddbfd83bf302692dcddb887e4c387137eb3cd6bd72707983d6de746b",
+      "new_hash": "4d0dfb97a5027f73e522c4d747d499891bddc18c2b6b16fbcc4f5dc5b27ae18e",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-17T17:54:03Z",
       "entity_type": "model_semantics",
@@ -9931,76 +10001,6 @@
       "new_hash": "2715828637c9102fca4140d682fdaa834b8adab45baccf056ed0af0fbdb4c214",
       "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
       "summary": "Verified semantic facts changed on the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-3.7-flash",
-      "change_type": "semantic_changed",
-      "previous_hash": "a28c66d96ff15d346d59882daaedc372f4721f2bf69facf28ffbe7227ba8d7f5",
-      "new_hash": "a15a8a0c8d7e042c544369fa0220ef768e17d059e836947fcd4422ed4e6a5563",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.7-flash",
-      "summary": "Verified semantic facts changed on the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-3.6-flash",
-      "change_type": "semantic_changed",
-      "previous_hash": "2f15eb668b34ae64950cbe73c625b623bac4133b3ed1bf0c30afbb95605eef1c",
-      "new_hash": "1fef9889dabd821452e950989faddd9a64c2ca3abdc37642b846f7ca42637bb8",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.6-flash",
-      "summary": "Verified semantic facts changed on the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-3.5-flash-lite",
-      "change_type": "semantic_changed",
-      "previous_hash": "07f4bdcd90c5d08a6f954cc467284c5c832612f1e81b0032a5425ff6d4c91b04",
-      "new_hash": "9fa9dda01d11557670ae09bc4cde60a7e8662df6ce89baa56461fa66f904d10e",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite",
-      "summary": "Verified semantic facts changed on the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-3.5-flash",
-      "change_type": "semantic_changed",
-      "previous_hash": "43e1fcc40260bb4baa53ed56d9d6db72c72cc5e5eba84037da6b1730acc843a2",
-      "new_hash": "dfd5f7366a021f8c72a4a31ba9e8a1080c218b89766b9750b274b1830dd3ecc5",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash",
-      "summary": "Verified semantic facts changed on the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "source",
-      "entity_key": "mistral-pricing",
-      "change_type": "content_changed",
-      "previous_hash": "bd187d560462bb1e5b8d987ecda8a4a5498c923299876f03b2a7fb6a273199f7",
-      "new_hash": "5128c3f33b12e9f5576ecfe28764f3b0ac78ecfc87f6340b053fc2eb8ed46e03",
-      "source_url": "https://docs.mistral.ai/inference/pricing",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "source",
-      "entity_key": "mistral-models",
-      "change_type": "content_changed",
-      "previous_hash": "6193af5f1f5aeb125dc71fcc6d034f314ceebc38915ab60c0e63163a04697d70",
-      "new_hash": "6053dce5ee18b903e3687eaab965f8a9723a8288ebceb084c7d0d0a5b85330f8",
-      "source_url": "https://docs.mistral.ai/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-10-30T05:42:10Z",
-      "entity_type": "source",
-      "entity_key": "anthropic-prompting-best-practices",
-      "change_type": "content_changed",
-      "previous_hash": "c5a928df447587aec7df0a243fc1b3d04505ff868e1361ae222e3a2f6e5ec22d",
-      "new_hash": "06d48b87618e3a90b50c7cd15fb70089bf1992b9a77de4fdc55a3bda41ca2579",
-      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "summary": "Normalized official-source content changed."
     }
   ]
 }
