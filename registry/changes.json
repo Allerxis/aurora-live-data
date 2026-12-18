@@ -1,7 +1,67 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-18T05:13:56Z",
+  "generated_at": "2026-12-18T17:40:57Z",
   "changes": [
+    {
+      "observed_at": "2026-12-18T17:40:57Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-prompting-best-practices",
+      "change_type": "content_changed",
+      "previous_hash": "e51ebf38cce8bd78e6fa59a686cbd58c45adf12b49c362b1f3e8306715da7065",
+      "new_hash": "5a917be7ddcb03aef8282f1601e1151c90744445fe414ce4f5428be16b9197e9",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T17:40:57Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-deprecations",
+      "change_type": "content_changed",
+      "previous_hash": "90c0cc172f8e31f45f10f30bbfe8cce6f2f92df49a8262c2ebaa2fb46e4406cf",
+      "new_hash": "d5081b70f1c81022c6d20d0fdef9018a36910bd6f4f98da3b2a0990cf547015e",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T17:40:57Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "c65a4b616e35fb07b161d9906860edefaa6da18b5cb2bc369fe9f5da8d727fd5",
+      "new_hash": "9284b6f6f00675975711a15649e54487bef402bcb082abe70f6c29c2e78785fc",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T17:40:57Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "c705fea157927c8d375cc3fe88ca9ea2a96a848d61cc83d3b538865c77817f56",
+      "new_hash": "9f0f84597c3834cdaf1dbd89abc3e1c1da57b1a5515edd01ffcc9d3970e635b9",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T17:40:57Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-models",
+      "change_type": "content_changed",
+      "previous_hash": "322f2cf9b72d137c42a6a699d13df087b806aee1081324b7edd40775fd763ad8",
+      "new_hash": "972d03a7e9eb9734ce86b9ae27c7741c771444bffbbf89caa8cb33ba2c2ba971",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-18T17:40:57Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "4d0dfb97a5027f73e522c4d747d499891bddc18c2b6b16fbcc4f5dc5b27ae18e",
+      "new_hash": "ea650f99cd00df416841fceaaec964af014fcf4dd5f46a61f54c84c6c3e1c71d",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-18T05:13:56Z",
       "entity_type": "source",
@@ -9941,66 +10001,6 @@
       "new_hash": "c32da48d730661a45fe9eddbe227e8729702143e13046dd0451f7fadfe2e8071",
       "source_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
       "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:devstral-small-2505",
-      "change_type": "semantic_changed",
-      "previous_hash": "0c157d49564367ba7c5ae1efb0e32b82d98fe44b8c79648d031c79302277faa8",
-      "new_hash": "36d2705c7e5bc8cf602fb4b47c32f2e0162a3f48fa59eae4e90fe42bf1e4874a",
-      "source_url": "https://docs.mistral.ai/models/devstral-small-1-0-25-05",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:devstral-medium-2507",
-      "change_type": "semantic_changed",
-      "previous_hash": "77d8f3b909c446bffb8653493312653b3f1c63c8863f250e4aa98a07db3e3b57",
-      "new_hash": "c6cd1bc69170729affd66f81c30b54288b0dafbb7413c1b2e9daebe34ccc3c9a",
-      "source_url": "https://docs.mistral.ai/models/devstral-medium-1-0-25-07",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:devstral-2512",
-      "change_type": "semantic_changed",
-      "previous_hash": "2c8908d4e0147db20d01be6d1514d4073747f16aa94177809a0f0dd2c06c2b11",
-      "new_hash": "aca080717cb145d26a2b13472187ad788f136c48ae6593da1c2f9ed830f3561b",
-      "source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "mistral:devstral",
-      "change_type": "semantic_changed",
-      "previous_hash": "a9dfdd3d11007d2f6fb730e9d397a623bddd28f49c997ff5425f58035de5dd5b",
-      "new_hash": "fee99fead7b688bc9f5f32b32c4a69159a5050c22386ffab4d8eee50a9850251",
-      "source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
-      "summary": "Verified semantic facts changed on the official Mistral model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-4-argon",
-      "change_type": "semantic_changed",
-      "previous_hash": "cb97e475d92f8ff491a4f94237d0664074327ee2b51f068b31889001d80d5754",
-      "new_hash": "8e63d7720bf061f5f6bc02f1a4bea693765231435e2c8df763dcf60d138e5328",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
-      "summary": "Verified semantic facts changed on the official Google model detail page."
-    },
-    {
-      "observed_at": "2026-10-30T17:58:59Z",
-      "entity_type": "model_semantics",
-      "entity_key": "google:gemini-3.8-flash",
-      "change_type": "semantic_changed",
-      "previous_hash": "e85bce5ff96996beab0a3f78a6bb4611f52f6b8838171e9271d3fa0d07456b62",
-      "new_hash": "2715828637c9102fca4140d682fdaa834b8adab45baccf056ed0af0fbdb4c214",
-      "source_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
-      "summary": "Verified semantic facts changed on the official Google model detail page."
     }
   ]
 }
