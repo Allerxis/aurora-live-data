@@ -1,7 +1,7 @@
 {
   "schema_version": "0.19.0",
   "provider": "openai",
-  "generated_at": "2026-12-19T05:03:09Z",
+  "generated_at": "2026-12-19T16:58:36Z",
   "semantics": {
     "present_in_current_sources": "True means the deterministic discovery adapter found this candidate during the current refresh. It does not by itself prove API availability or product availability.",
     "verification_state": "verified_official_detail means facts were parsed during this refresh from a matching official model detail page. verified_official_detail_stale preserves previously verified facts but they must be revalidated before being treated as current."
@@ -18,7 +18,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -50,7 +50,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -82,7 +82,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -93,7 +93,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-4",
       "semantic_hash": "271b33351e2e94984684185f502cfc7ba2a94094b063593e649e5c8efd08ff86",
       "semantic_error": null,
@@ -162,7 +162,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all",
@@ -176,7 +176,7 @@
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a",
         "openai-prompt-engineering": "50737ed5bbb62697e796d4fff54cce145e1c8bb5020a03abad647591bcbd9f30"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-4.1",
       "semantic_hash": "a948abb0a9e5e92566981a4f460c04729452d8090e32a39c51205ade7ee0bc28",
       "semantic_error": null,
@@ -245,7 +245,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T14:00:02Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-prompt-engineering"
@@ -277,7 +277,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -309,7 +309,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -320,7 +320,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-4o",
       "semantic_hash": "346742e689cec2228468239041167d7788e3fb47bc442fd1a52c39436f1dbd8b",
       "semantic_error": null,
@@ -389,7 +389,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all",
@@ -403,7 +403,7 @@
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a",
         "openai-prompt-engineering": "50737ed5bbb62697e796d4fff54cce145e1c8bb5020a03abad647591bcbd9f30"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5",
       "semantic_hash": "088b8ae0c8feb0f04ae9fd0339c355d8ea8bb4d821107e323b49e41ff8dd9cf8",
       "semantic_error": null,
@@ -472,7 +472,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -483,7 +483,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5-codex",
       "semantic_hash": "246d2b0b905780f613fff5e7a2d0c29dbe30303dcad60c4f79043ecbec961237",
       "semantic_error": null,
@@ -552,7 +552,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -563,7 +563,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1",
       "semantic_hash": "df0630be4fac401487375414cd0b3f8ab8fe82aaf6ce17ef036b6262b2b7cc46",
       "semantic_error": null,
@@ -632,7 +632,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -643,7 +643,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1-codex",
       "semantic_hash": "bc06c563ad32fcef48c94da065d3413344398292d48c3a4533515bf67d9a7578",
       "semantic_error": null,
@@ -712,7 +712,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -723,7 +723,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1-codex-max",
       "semantic_hash": "d8b97e4f7e5a9f81914a0506ded90f696634e0a43aa69fd0c9538a83a5c680f2",
       "semantic_error": null,
@@ -792,7 +792,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -803,7 +803,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini",
       "semantic_hash": "c6b4140f98f99f645a6e20df276275f510d0bfe454ffc78855c7c706eaf96848",
       "semantic_error": null,
@@ -872,7 +872,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -883,7 +883,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.2",
       "semantic_hash": "4df312c8890b86c285d255e075c5daf2a2589cc9e70daa77aee31150c0e4b4a5",
       "semantic_error": null,
@@ -952,7 +952,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -963,7 +963,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.2-codex",
       "semantic_hash": "cf85a3ddd2d17ce4de30a86ca4952b4f157b101145c9eee49dfe18ceea42412d",
       "semantic_error": null,
@@ -1032,7 +1032,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -1064,7 +1064,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -1075,7 +1075,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex",
       "semantic_hash": "a2bb0a98abd772aa2b6831bc27d6eed4414dee9c2038853c7b08e2e5e88931b8",
       "semantic_error": null,
@@ -1144,7 +1144,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -1155,7 +1155,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.4",
       "semantic_hash": "526b856cd7633887701a692dd6c4358f6da083d67530977fe3419f5bb473b7a3",
       "semantic_error": null,
@@ -1235,7 +1235,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -1267,7 +1267,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -1278,7 +1278,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.5",
       "semantic_hash": "877dd5091525c4d312f7bc98db00f4f2058ac45c7a7caa3a0fcf553ab4077746",
       "semantic_error": null,
@@ -1358,7 +1358,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1393,7 +1393,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1428,7 +1428,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models"
@@ -1439,7 +1439,7 @@
       "source_hashes": {
         "openai-models": "662b37354f57b9db1cff239366a473a1d2e5899099d992942f74532187510cdf"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "semantic_hash": "04daa2aaba897e61b944134b07f575f01f2bbae650c03abf933eaac6b0df2127",
       "semantic_error": null,
@@ -1526,7 +1526,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1561,7 +1561,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-26T18:40:13Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models"
@@ -1572,7 +1572,7 @@
       "source_hashes": {
         "openai-models": "662b37354f57b9db1cff239366a473a1d2e5899099d992942f74532187510cdf"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
       "semantic_hash": "5a2608ffb29914615005ced58f80fd80387ac99d18bcfe6740d439b0a7a79f22",
       "semantic_error": null,
@@ -1659,7 +1659,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1697,7 +1697,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1711,7 +1711,7 @@
         "openai-models": "662b37354f57b9db1cff239366a473a1d2e5899099d992942f74532187510cdf",
         "openai-prompt-engineering": "50737ed5bbb62697e796d4fff54cce145e1c8bb5020a03abad647591bcbd9f30"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "semantic_hash": "a4ab029b775328e15ba119a1e24ddba6c4696225b4a18308e74083405470be04",
       "semantic_error": null,
@@ -1785,7 +1785,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-12T05:50:01Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1823,7 +1823,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-12T05:50:01Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -1837,7 +1837,7 @@
         "openai-models": "662b37354f57b9db1cff239366a473a1d2e5899099d992942f74532187510cdf",
         "openai-prompt-engineering": "50737ed5bbb62697e796d4fff54cce145e1c8bb5020a03abad647591bcbd9f30"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
       "semantic_hash": "37f76e529b966889bbd934c082fa0d8b8821eae05b6e8a920dcd07406aa353e7",
       "semantic_error": null,
@@ -1910,7 +1910,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -1921,7 +1921,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o1-mini",
       "semantic_hash": "a0d6aaca4798c3e63d578c8f24075f041a1aff6830491df2809424e4964e70ef",
       "semantic_error": null,
@@ -1990,7 +1990,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2001,7 +2001,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o1-preview",
       "semantic_hash": "d9ddbdb98d806ce429eeb311e39a7eaec503790b019fcf76d7d1816123f1738d",
       "semantic_error": null,
@@ -2070,7 +2070,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2081,7 +2081,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o1-pro",
       "semantic_hash": "15d10aed1fd8909d3e0f68a8239509df7f36da8939ab15929732af006cdfa3c4",
       "semantic_error": null,
@@ -2150,7 +2150,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2161,7 +2161,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o3-deep-research",
       "semantic_hash": "113b06e761cffd8b019a7a47ac9aedde8ad2d36b44bdd202d1b928aa2919cefb",
       "semantic_error": null,
@@ -2230,7 +2230,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2241,7 +2241,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o3-mini",
       "semantic_hash": "2546acd7d6f46d307e73186837c110eb041d5c6edfdf88525b519da683ebcf16",
       "semantic_error": null,
@@ -2310,7 +2310,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2321,7 +2321,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o3-pro",
       "semantic_hash": "c614c56675d280b2fb9d2fb1610b2328fbd0190edbbf6ddd6d19382d62b27309",
       "semantic_error": null,
@@ -2390,7 +2390,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2401,7 +2401,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o4-mini",
       "semantic_hash": "27b1f0ee5746bcd5c7d55a2b8a58bb45b8db61b8fbb502811ded730f8ddc954b",
       "semantic_error": null,
@@ -2470,7 +2470,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-19T05:03:09Z",
+      "last_seen_at": "2026-12-19T16:58:36Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -2481,7 +2481,7 @@
       "source_hashes": {
         "openai-models-all": "fcf7f6f5f493706dfd98f149782dd1929b4ef3b17c42168bc84d5258f8f4c22a"
       },
-      "semantic_verified_at": "2026-12-19T05:03:09Z",
+      "semantic_verified_at": "2026-12-19T16:58:36Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o4-mini-deep-research",
       "semantic_hash": "00eb78e8f476d466917a43e0b72347c06a118dc65798b3a01792efefbba8d53c",
       "semantic_error": null,
