@@ -1,7 +1,147 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-21T21:01:23Z",
+  "generated_at": "2026-12-22T06:39:04Z",
   "changes": [
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-6.3-astra",
+      "change_type": "semantic_changed",
+      "previous_hash": "37f76e529b966889bbd934c082fa0d8b8821eae05b6e8a920dcd07406aa353e7",
+      "new_hash": "58a0b919e1cc2adc2efffaed9a403e3c38f196c5efed1ef44903a670f72ab728",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-6.2-sol",
+      "change_type": "semantic_changed",
+      "previous_hash": "a4ab029b775328e15ba119a1e24ddba6c4696225b4a18308e74083405470be04",
+      "new_hash": "73652c0e40d16165e592871f607b0057093bdfe6fb64566db8b19fda4831f24b",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-6.1-terra",
+      "change_type": "semantic_changed",
+      "previous_hash": "5a2608ffb29914615005ced58f80fd80387ac99d18bcfe6740d439b0a7a79f22",
+      "new_hash": "230bf7bf79d1957d28cc6f22460115055309a71999753800adb5c33d2bacf44d",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-6-luna",
+      "change_type": "semantic_changed",
+      "previous_hash": "04daa2aaba897e61b944134b07f575f01f2bbae650c03abf933eaac6b0df2127",
+      "new_hash": "ded8ad66ea50c29e503a63c60a675c2ee96db07c8eeea84f8aa7709783c55255",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-5.5",
+      "change_type": "semantic_changed",
+      "previous_hash": "877dd5091525c4d312f7bc98db00f4f2058ac45c7a7caa3a0fcf553ab4077746",
+      "new_hash": "9bd5267d801a378eaeba271b75db20231af896ef4bf89d8f447d96181465e434",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-5.5",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-5.4",
+      "change_type": "semantic_changed",
+      "previous_hash": "526b856cd7633887701a692dd6c4358f6da083d67530977fe3419f5bb473b7a3",
+      "new_hash": "f4b31bd8c237f006aa69b183ff6edec5b578ef456563c7252e5bcb2034750578",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-5.3-codex",
+      "change_type": "semantic_changed",
+      "previous_hash": "a2bb0a98abd772aa2b6831bc27d6eed4414dee9c2038853c7b08e2e5e88931b8",
+      "new_hash": "1a5a87ba15e9d713b0d1614feceef81cef18c3278fd7b069da5bb620b11e5fe9",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-5.2",
+      "change_type": "semantic_changed",
+      "previous_hash": "4df312c8890b86c285d255e075c5daf2a2589cc9e70daa77aee31150c0e4b4a5",
+      "new_hash": "90cc0c7b5f43f9ec72bf0852401c4fdbfc52827d11164c0d005e0d6edb83846d",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-5.2",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-5.1",
+      "change_type": "semantic_changed",
+      "previous_hash": "df0630be4fac401487375414cd0b3f8ab8fe82aaf6ce17ef036b6262b2b7cc46",
+      "new_hash": "0e8daa3e0e09addb9944ab925ee282c1c34f2c8d655fbf8c9b05db46b6d60d6c",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-5.1",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-4o",
+      "change_type": "semantic_changed",
+      "previous_hash": "346742e689cec2228468239041167d7788e3fb47bc442fd1a52c39436f1dbd8b",
+      "new_hash": "1e7dfb04c94ee7cde3940664d7dd456b2f8c6917e3ab072d5641b942bb03b920",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-4o",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "model_semantics",
+      "entity_key": "openai:gpt-4.1",
+      "change_type": "semantic_changed",
+      "previous_hash": "a948abb0a9e5e92566981a4f460c04729452d8090e32a39c51205ade7ee0bc28",
+      "new_hash": "9df45e0416c6b9f1fa2b5f93dfd6bb97297bed230b2fbce6b88b200709342601",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-4.1",
+      "summary": "Verified semantic facts changed on the official OpenAI model detail page."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-deprecations",
+      "change_type": "content_changed",
+      "previous_hash": "f3cbf11a58d21d08398d8e2ea861592652c3e3c937436dc3d9c4e3ef095ad600",
+      "new_hash": "9642a9721f3f62ab5915548d72ee87edd1c79085aba58952690a701b97a05986",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "aedd897a944f4d6dd8fa1cc63a65aef0e2dace2037664a8e80511c753c2515b8",
+      "new_hash": "f28e45fb4643e20a733f6c77db503a1325fca6dcba601d139b00d2111d839a7b",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-22T06:39:04Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-models",
+      "change_type": "content_changed",
+      "previous_hash": "7e501e78a3d05f9081887549e3eca1832567457fff4cf877e648f0aa1c859267",
+      "new_hash": "f7309f16f46b882e397dd755cfacceacae55f4e0c4c285a77b552b908f33732b",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-21T21:01:23Z",
       "entity_type": "model_candidate",
@@ -9856,146 +9996,6 @@
       "observed_at": "2026-11-02T21:41:27Z",
       "entity_type": "model_candidate",
       "entity_key": "google:gemini-4-argon",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.8-live-extended-thinking",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.8-live",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.8-flash-tts",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.8-flash-lite-tts",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.8-flash",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.7-flash",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.6-flash",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.5-transcribe-live",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.5-transcribe",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.5-live-translate-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.5-flash-lite",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.5-flash",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.1-pro-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-3.1-flash-tts-preview",
       "change_type": "candidate_not_seen",
       "previous_hash": null,
       "new_hash": null,
