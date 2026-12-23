@@ -1,7 +1,67 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-22T19:15:33Z",
+  "generated_at": "2026-12-23T05:54:57Z",
   "changes": [
+    {
+      "observed_at": "2026-12-23T05:54:57Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "104a366115324ef360b3d207ddfdaebed0573f6b9d18e5593d40466fb736052c",
+      "new_hash": "9dae87e6afefde3b22812c1fb24d1a005498ec377e59f632074a4327e6f93e58",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-23T05:54:57Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-deprecations",
+      "change_type": "content_changed",
+      "previous_hash": "39f15ee0c26c4b8d2f296e5ae317d2e10f534ef7d53a2f0917855511b8aba096",
+      "new_hash": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-23T05:54:57Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "4b8b6d15db6943cad74968a5c14729a2de3eccb54cb6d1fc32d2ad4acd260fc5",
+      "new_hash": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-23T05:54:57Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "new_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-23T05:54:57Z",
+      "entity_type": "source",
+      "entity_key": "anthropic-models",
+      "change_type": "content_changed",
+      "previous_hash": "0e75114e4630237fe90248a078a13f73e81cf90558d6c4a5cb2c06d53e271ed5",
+      "new_hash": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-23T05:54:57Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "216760925223e22b9aaab04fbb4f0ee1921faa64bb3be1ffbf85676d485f6390",
+      "new_hash": "7467bcd87180267f43417314fde54bb2992c2a8c8cb003568db4b6a00682decf",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-22T19:15:33Z",
       "entity_type": "source",
@@ -9936,66 +9996,6 @@
       "observed_at": "2026-11-02T21:41:27Z",
       "entity_type": "model_candidate",
       "entity_key": "google:gemini-robotics-er-1.6-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-robotics-er-1.5-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-omni-flash-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-omni-1.1-flash",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-nano-banana-2.1",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-live-2.5-flash-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-flash-latest",
       "change_type": "candidate_not_seen",
       "previous_hash": null,
       "new_hash": null,

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-22T19:15:33Z",
+  "generated_at": "2026-12-23T05:54:57Z",
   "purpose": "Source-anchored prompt-engineering guidance. A rule is current only while deterministic evidence patterns remain present in the tracked official source.",
   "trust_model": {
     "verified_official_guidance": "All configured evidence patterns matched the current official source.",
@@ -46,7 +46,7 @@
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
       "source_hash": "3a7708b34020b208f559e12f7bddf0928bbedc48eeeb1c2c02d917ad00fc51ff",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "examples are one of the most reliable",
         "3.?5 examples"
@@ -86,7 +86,7 @@
       "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
       "source_hash": "3a7708b34020b208f559e12f7bddf0928bbedc48eeeb1c2c02d917ad00fc51ff",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "XML tags help Claude",
         "consistent.*descriptive tag"
@@ -187,7 +187,7 @@
       "source_url": "https://docs.mistral.ai/inference/prompting",
       "source_hash": "50a928443887be0e67cf337380fe9dba525331cf9d0fd3159351d51eaea0b3a5",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "system prompt.*beginning of the conversation",
         "user prompt.*specific context or instructions"
@@ -205,9 +205,9 @@
       "guidance": "Place stable application rules in developer/instructions-level content and keep end-user task input in user/input content; higher-authority developer instructions take precedence over user instructions.",
       "source_key": "openai-prompt-engineering",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "source_hash": "104a366115324ef360b3d207ddfdaebed0573f6b9d18e5593d40466fb736052c",
+      "source_hash": "9dae87e6afefde3b22812c1fb24d1a005498ec377e59f632074a4327e6f93e58",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "developer messages are instructions",
         "prioritized ahead of.*user messages"
@@ -225,9 +225,9 @@
       "guidance": "Use clear Markdown structure and/or XML-style tags to separate instructions from supporting context and other logical prompt sections.",
       "source_key": "openai-prompt-engineering",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "source_hash": "104a366115324ef360b3d207ddfdaebed0573f6b9d18e5593d40466fb736052c",
+      "source_hash": "9dae87e6afefde3b22812c1fb24d1a005498ec377e59f632074a4327e6f93e58",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "Markdown headers and lists",
         "XML tags.*delineate"
@@ -248,7 +248,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "Never modify earlier messages",
         "Only append new"
@@ -269,7 +269,7 @@
       "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
       "source_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
       "verification_state": "verified_official_guidance",
-      "verified_at": "2026-12-22T19:15:33Z",
+      "verified_at": "2026-12-23T05:54:57Z",
       "evidence_patterns": [
         "Front-load static content",
         "system prompts.*few-shot examples.*reference documents"
