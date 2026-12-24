@@ -1,7 +1,17 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-24T05:58:02Z",
+  "generated_at": "2026-12-24T18:41:48Z",
   "changes": [
+    {
+      "observed_at": "2026-12-24T18:41:48Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "9dae87e6afefde3b22812c1fb24d1a005498ec377e59f632074a4327e6f93e58",
+      "new_hash": "fd53605abf332b1d44021cc13e574fa1c58c70667e7c1daf7b21cd7cc1144c9d",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-23T18:58:10Z",
       "entity_type": "source",
@@ -9986,16 +9996,6 @@
       "observed_at": "2026-11-02T21:41:27Z",
       "entity_type": "model_candidate",
       "entity_key": "google:gemini-robotics-er-2-streaming-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:gemini-robotics-er-2-preview",
       "change_type": "candidate_not_seen",
       "previous_hash": null,
       "new_hash": null,
