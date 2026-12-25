@@ -1,6 +1,6 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-24T18:41:48Z",
+  "generated_at": "2026-12-25T05:54:09Z",
   "warning": "Discovery is not semantic verification. Use only records whose verification_state is verified_official_detail as authoritative for facts such as context, pricing, modalities, endpoints, features or tools.",
   "models": [
     {
@@ -14,7 +14,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -46,7 +46,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -89,7 +89,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -121,7 +121,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -153,7 +153,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -196,7 +196,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -239,7 +239,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -271,7 +271,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -303,7 +303,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -346,7 +346,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -357,7 +357,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/fable-5/overview",
       "semantic_hash": "f4612b85f2bfe1d6e39e34ec004112d4a516fb2b2906915b788dc15206943da1",
       "semantic_error": null,
@@ -426,7 +426,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -437,7 +437,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
       "semantic_hash": "df16fcf14940984ce66ba127c3658e22cf698416ac4a556465e01c5d3f232725",
       "semantic_error": null,
@@ -506,7 +506,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -520,7 +520,7 @@
         "anthropic-models": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
       "semantic_hash": "046c728d5f93eb16926bdecea96d6e0a1217d18c74747ef55c5242a1c3745e8e",
       "semantic_error": null,
@@ -588,7 +588,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -599,7 +599,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
       "semantic_hash": "8963641c191ce36184376b20b165a336382af81f81a2d9e41e5265bea541355f",
       "semantic_error": null,
@@ -668,7 +668,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-07T18:56:09Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -682,7 +682,7 @@
         "anthropic-models": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
       "semantic_hash": "407e7c8cbb6a39a7cc74a42cb9a9b36ceedc4b14b92ab5a78acd6fe0c54ad72d",
       "semantic_error": null,
@@ -751,7 +751,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -762,7 +762,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/mythos-5/overview",
       "semantic_hash": "8b246bbec2a2cbbb1f12493f3174ed47b954bcf9c01fc10200a3bafaf039637c",
       "semantic_error": null,
@@ -829,7 +829,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -840,7 +840,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/mythos-5-1/overview",
       "semantic_hash": "b43e2f94e7bcec1121dbcd8da58bc016262a4cab23f1d97e4c1db3d9e22bff85",
       "semantic_error": null,
@@ -907,7 +907,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -918,7 +918,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
       "semantic_hash": "a51e3cc888c6e5f0923596c3b3d505115db6f1c426ff2a9bf49e7d965833b56f",
       "semantic_error": null,
@@ -982,7 +982,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1025,7 +1025,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1068,7 +1068,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1100,7 +1100,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1111,7 +1111,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
       "semantic_hash": "2d98fe3e1bdd0373c866a5508692e3dabe285ef2e02e4c54da0184532b6b8bd8",
       "semantic_error": null,
@@ -1179,7 +1179,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1190,7 +1190,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
       "semantic_hash": "2d98fe3e1bdd0373c866a5508692e3dabe285ef2e02e4c54da0184532b6b8bd8",
       "semantic_error": null,
@@ -1258,7 +1258,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -1272,7 +1272,7 @@
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f",
         "anthropic-prompting-best-practices": "3a7708b34020b208f559e12f7bddf0928bbedc48eeeb1c2c02d917ad00fc51ff"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
       "semantic_hash": "406dc6343172d7cf31efb5f0fa66430da92b28ee896903e226d082a1f01ded92",
       "semantic_error": null,
@@ -1340,7 +1340,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1351,7 +1351,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
       "semantic_hash": "f276f742bc1aed7f42e5a866d0ba0f3b31a91b0489be2d28f0a276ab0f840f38",
       "semantic_error": null,
@@ -1420,7 +1420,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1431,7 +1431,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-8/overview",
       "semantic_hash": "13cde435a43c69372bb6b5a576c946e293e4360c5f65196eae4718169ebf24b0",
       "semantic_error": null,
@@ -1500,7 +1500,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1511,7 +1511,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-5/overview",
       "semantic_hash": "26b8b10854bb4832ee2881bc50746b3f52de6f332f788cc24d749b1f6d97dc44",
       "semantic_error": null,
@@ -1580,7 +1580,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1591,7 +1591,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
       "semantic_hash": "7d0f1163ca9e81634647a07a259619a6ca78d89dd2bde4df997220e2dd211a8d",
       "semantic_error": null,
@@ -1660,7 +1660,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -1677,7 +1677,7 @@
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f",
         "anthropic-prompting-best-practices": "3a7708b34020b208f559e12f7bddf0928bbedc48eeeb1c2c02d917ad00fc51ff"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
       "semantic_hash": "4b24bd3cc6788c9299d141199127107dd46eddba5b57fcad1dd9e82c2391dbc2",
       "semantic_error": null,
@@ -1745,7 +1745,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1777,7 +1777,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1856,7 +1856,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1935,7 +1935,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1946,7 +1946,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
       "semantic_hash": "45d3d224ca67cb49566e5b3c95d3a8342a3f850f8a1b69b1375dbd9883a72c9b",
       "semantic_error": null,
@@ -2014,7 +2014,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -2025,7 +2025,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
       "semantic_hash": "825f3a7d68d1d75c3d63a3954a4008763ac46d0683fdfa5e16bb6afb26248d9e",
       "semantic_error": null,
@@ -2094,7 +2094,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -2105,7 +2105,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
       "semantic_hash": "a47d5e32b712c6fc2a1dac5cbd9a00ac7ecfdc6c5f9b669d2fb48eed4bdeffb0",
       "semantic_error": null,
@@ -2174,7 +2174,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -2188,7 +2188,7 @@
         "anthropic-models": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
       "semantic_hash": "9bf1a8a51343c00c37e68e1ab9c35d2a709ea68fc5f549f07ef282006822f938",
       "semantic_error": null,
@@ -9421,7 +9421,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:27:02Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "meta-llama4-model-card"
@@ -9453,7 +9453,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:27:02Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "meta-llama4-model-card"
@@ -9485,7 +9485,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:27:02Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "meta-llama4-model-card"
@@ -9517,7 +9517,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:27:02Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "meta-llama4-model-card"
@@ -9528,7 +9528,7 @@
       "source_hashes": {
         "meta-llama4-model-card": "42dfefbdb3359ab94293b7a6aa5bb18d27c37579a8220544925bbec96c943734"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/MODEL_CARD.md",
       "semantic_hash": "339259f5b1c223168c0377ce2ee46f2deb3a8ba9d147816bc928f0021601b55e",
       "semantic_error": null,
@@ -9565,7 +9565,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:27:02Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "meta-llama4-model-card"
@@ -9576,7 +9576,7 @@
       "source_hashes": {
         "meta-llama4-model-card": "42dfefbdb3359ab94293b7a6aa5bb18d27c37579a8220544925bbec96c943734"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/MODEL_CARD.md",
       "semantic_hash": "af0ddf1b8353d4f871b44574b8b22d271bba0e6902894b7f449423d089451305",
       "semantic_error": null,
@@ -9643,7 +9643,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-labs",
@@ -9667,7 +9667,7 @@
         "mistral-labs": "f71d82b078f836d99c4073cf1635d8ff8de6c6050ce456e7a639fd0ae31f57eb",
         "mistral-prompting": "50a928443887be0e67cf337380fe9dba525331cf9d0fd3159351d51eaea0b3a5"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-25-01",
       "semantic_hash": "745c9f6ecd6476d335ec0db1586c537e68a00dbfa36ce1b646ae7e3f1567f8db",
       "semantic_error": null,
@@ -9706,7 +9706,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -9748,7 +9748,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -9759,7 +9759,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-25-08",
       "semantic_hash": "db74bdcd94780fc098d88b1c6d8424069921b2d9414d03567cb06aaded8d36eb",
       "semantic_error": null,
@@ -9798,7 +9798,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -9810,7 +9810,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-25-01",
       "semantic_hash": "0bd08b035295f61416a1ee0b168d69bcee86d9ac5c9584ea761058e35bf44427",
       "semantic_error": null,
@@ -9849,7 +9849,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -9861,7 +9861,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-25-08",
       "semantic_hash": "db74bdcd94780fc098d88b1c6d8424069921b2d9414d03567cb06aaded8d36eb",
       "semantic_error": null,
@@ -9900,7 +9900,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -9911,7 +9911,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-embed-25-05",
       "semantic_hash": "983fab2d0727bdcb74f86e1382dc51730a2a2bd55dedac1083bd781200e9f39b",
       "semantic_error": null,
@@ -9944,7 +9944,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -9955,7 +9955,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-embed-25-05",
       "semantic_hash": "983fab2d0727bdcb74f86e1382dc51730a2a2bd55dedac1083bd781200e9f39b",
       "semantic_error": null,
@@ -9988,7 +9988,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10000,7 +10000,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/codestral-25-08",
       "semantic_hash": "db74bdcd94780fc098d88b1c6d8424069921b2d9414d03567cb06aaded8d36eb",
       "semantic_error": null,
@@ -10039,7 +10039,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10071,7 +10071,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10083,7 +10083,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
       "semantic_hash": "2a854609bdd7e9ed55ae4c65700772295bd0c5bde2a4828057d43dbf2818a8a5",
       "semantic_error": null,
@@ -10121,7 +10121,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10132,7 +10132,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
       "semantic_hash": "6d53c76d7d0b8b941a21349703bd7873e2983250b7aa49d778c285234d5d355b",
       "semantic_error": null,
@@ -10170,7 +10170,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10181,7 +10181,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-small-1-1-25-07",
       "semantic_hash": "b81d3786661365e54a3d0667cfe1510c84acd2bcb63556cb6fc6d44367705c47",
       "semantic_error": null,
@@ -10219,7 +10219,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10231,7 +10231,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
       "semantic_hash": "6d53c76d7d0b8b941a21349703bd7873e2983250b7aa49d778c285234d5d355b",
       "semantic_error": null,
@@ -10269,7 +10269,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10281,7 +10281,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
       "semantic_hash": "6d53c76d7d0b8b941a21349703bd7873e2983250b7aa49d778c285234d5d355b",
       "semantic_error": null,
@@ -10319,7 +10319,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10331,7 +10331,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-medium-1-0-25-07",
       "semantic_hash": "8f03bf816eeeb7a06796bacd628637a7eda902170651d50cc0d5bef0e66d026a",
       "semantic_error": null,
@@ -10369,7 +10369,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10381,7 +10381,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-2-25-12",
       "semantic_hash": "6d53c76d7d0b8b941a21349703bd7873e2983250b7aa49d778c285234d5d355b",
       "semantic_error": null,
@@ -10419,7 +10419,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10430,7 +10430,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
       "semantic_hash": "1d3901d4fd971b788b20c9bcb5abd95eead50f716d2c52aaa37132ff5c122774",
       "semantic_error": null,
@@ -10468,7 +10468,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10480,7 +10480,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-small-1-0-25-05",
       "semantic_hash": "036958f69826287b571d1bde2d7a2dab3d6ba30f963b74f783f49c140e1bc5db",
       "semantic_error": null,
@@ -10518,7 +10518,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10530,7 +10530,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-small-1-1-25-07",
       "semantic_hash": "b81d3786661365e54a3d0667cfe1510c84acd2bcb63556cb6fc6d44367705c47",
       "semantic_error": null,
@@ -10568,7 +10568,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-labs",
@@ -10603,7 +10603,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10615,7 +10615,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
       "semantic_hash": "7885bc4a0201e5e4b0021e759751ad76711b927ed7a838cd37ddc8325c0802c2",
       "semantic_error": null,
@@ -10653,7 +10653,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-labs",
@@ -10668,7 +10668,7 @@
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9",
         "mistral-labs": "f71d82b078f836d99c4073cf1635d8ff8de6c6050ce456e7a639fd0ae31f57eb"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/devstral-small-2-25-12",
       "semantic_hash": "1d3901d4fd971b788b20c9bcb5abd95eead50f716d2c52aaa37132ff5c122774",
       "semantic_error": null,
@@ -10706,7 +10706,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10718,7 +10718,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/leanstral-1-5",
       "semantic_hash": "606d88ff5b04032036ec41e9c97d3cc98b83c3cc7c6d3764f1813385c04fe26b",
       "semantic_error": null,
@@ -10754,7 +10754,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-labs",
@@ -10769,7 +10769,7 @@
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9",
         "mistral-labs": "f71d82b078f836d99c4073cf1635d8ff8de6c6050ce456e7a639fd0ae31f57eb"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/leanstral-26-03",
       "semantic_hash": "b155aa418beadc9ffec7e6f7e8941b8eab94e04bb256d7707b999a38cbff282a",
       "semantic_error": null,
@@ -10805,7 +10805,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10817,7 +10817,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-creative-25-12",
       "semantic_hash": "149288fca7958b93e593c47ac4207761364c00c6d1591f84215f66a3cb85a7bc",
       "semantic_error": null,
@@ -10854,7 +10854,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10866,7 +10866,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-medium-1-0-25-06",
       "semantic_hash": "a764d3dc380db8cbd5e016bbe4880d3674e2b18563886df8b6695384b008e736",
       "semantic_error": null,
@@ -10902,7 +10902,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10914,7 +10914,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-medium-1-1-25-07",
       "semantic_hash": "fc3723e2b47d3bdb449c1568af02be40bd43eca8912580a1bd82a2b00cdaeffa",
       "semantic_error": null,
@@ -10950,7 +10950,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -10962,7 +10962,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-medium-1-2-25-09",
       "semantic_hash": "b373b34c6725ce963d2b3fe53a3292d7cca6fd00abac95f1d092a5d892d4ff59",
       "semantic_error": null,
@@ -10998,7 +10998,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11010,7 +11010,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-medium-1-2-25-09",
       "semantic_hash": "b373b34c6725ce963d2b3fe53a3292d7cca6fd00abac95f1d092a5d892d4ff59",
       "semantic_error": null,
@@ -11046,7 +11046,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11058,7 +11058,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-small-1-0-25-06",
       "semantic_hash": "b294343dcd5d98c467443de6e5cc8f68362ed135e10f84b20741f4055ab49d92",
       "semantic_error": null,
@@ -11094,7 +11094,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11106,7 +11106,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-small-1-1-25-07",
       "semantic_hash": "5e5dcf064ea81439c4413c7d3df41e0107405410d161736588518a35a3de04cf",
       "semantic_error": null,
@@ -11142,7 +11142,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11154,7 +11154,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-small-1-2-25-09",
       "semantic_hash": "21f9c8111a1ca2a5df69c3254767af64eb4fedeed5feae43e4b9fc8a834bab37",
       "semantic_error": null,
@@ -11190,7 +11190,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11202,7 +11202,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/magistral-small-1-2-25-09",
       "semantic_hash": "21f9c8111a1ca2a5df69c3254767af64eb4fedeed5feae43e4b9fc8a834bab37",
       "semantic_error": null,
@@ -11238,7 +11238,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11249,7 +11249,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-14b-25-12",
       "semantic_hash": "05561174a2a15c49a19c181472e36118cb97cbbd628b2f4bc4f0013c1721223e",
       "semantic_error": null,
@@ -11287,7 +11287,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11298,7 +11298,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-14b-25-12",
       "semantic_hash": "05561174a2a15c49a19c181472e36118cb97cbbd628b2f4bc4f0013c1721223e",
       "semantic_error": null,
@@ -11336,7 +11336,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11347,7 +11347,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-14b-25-12",
       "semantic_hash": "05561174a2a15c49a19c181472e36118cb97cbbd628b2f4bc4f0013c1721223e",
       "semantic_error": null,
@@ -11385,7 +11385,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11396,7 +11396,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-3b-25-12",
       "semantic_hash": "8dc632887d2a94400fb3a3f2ecbfb41a56df0ce03c710225520fff01899c4bf2",
       "semantic_error": null,
@@ -11434,7 +11434,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11445,7 +11445,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-8b-25-12",
       "semantic_hash": "00354a9b5a1265287da2039add3d72dbc3f13da03543b220641d978f1fc61d5c",
       "semantic_error": null,
@@ -11483,7 +11483,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11495,7 +11495,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3b-24-1",
       "semantic_hash": "8e32372cb23db0dcb6e69f115e26f6225e3710c755548931a06cee9ffa2de9e5",
       "semantic_error": null,
@@ -11533,7 +11533,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11544,7 +11544,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-3b-25-12",
       "semantic_hash": "8dc632887d2a94400fb3a3f2ecbfb41a56df0ce03c710225520fff01899c4bf2",
       "semantic_error": null,
@@ -11582,7 +11582,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11593,7 +11593,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-3b-25-12",
       "semantic_hash": "8dc632887d2a94400fb3a3f2ecbfb41a56df0ce03c710225520fff01899c4bf2",
       "semantic_error": null,
@@ -11631,7 +11631,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11643,7 +11643,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-8b-24-1",
       "semantic_hash": "7531367719c1461d4f40c26d84e4ffcf67ecc527d22df78c0a4e0ad83b1d316a",
       "semantic_error": null,
@@ -11681,7 +11681,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11692,7 +11692,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-8b-25-12",
       "semantic_hash": "00354a9b5a1265287da2039add3d72dbc3f13da03543b220641d978f1fc61d5c",
       "semantic_error": null,
@@ -11730,7 +11730,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11741,7 +11741,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ministral-3-8b-25-12",
       "semantic_hash": "00354a9b5a1265287da2039add3d72dbc3f13da03543b220641d978f1fc61d5c",
       "semantic_error": null,
@@ -11779,7 +11779,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11790,7 +11790,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-embed-23-12",
       "semantic_hash": "912715693ad608bc17fb54a1077bdf8e5ba3cb7f07595f486de254dc0d092c30",
       "semantic_error": null,
@@ -11823,7 +11823,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11834,7 +11834,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-embed-23-12",
       "semantic_hash": "912715693ad608bc17fb54a1077bdf8e5ba3cb7f07595f486de254dc0d092c30",
       "semantic_error": null,
@@ -11867,7 +11867,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11878,7 +11878,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-large-4-0",
       "semantic_hash": "bc4909f0d7b2473d6a37dfff7782ca44c383618c9069651c82a38b1451f8eed5",
       "semantic_error": null,
@@ -11918,7 +11918,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -11930,7 +11930,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-large-1-0-24-02",
       "semantic_hash": "4c3c8d85c7d1d3559e0cebcfcd04fe264e9bb688647be2e05e26ce411ed082f0",
       "semantic_error": null,
@@ -11967,7 +11967,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12009,7 +12009,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12021,7 +12021,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-large-2-1-24-11",
       "semantic_hash": "892bdc974432f1336eb3e6a06410a2b2a78e72e07c4e108eb30f457b495bae44",
       "semantic_error": null,
@@ -12060,7 +12060,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12072,7 +12072,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-large-3-25-12",
       "semantic_hash": "c12916d42c670b7dec87ed7bd7c5243ed1a4d4f08870a84cc7f43da5c90fd3ee",
       "semantic_error": null,
@@ -12112,7 +12112,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12123,7 +12123,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-large-3-25-12",
       "semantic_hash": "c12916d42c670b7dec87ed7bd7c5243ed1a4d4f08870a84cc7f43da5c90fd3ee",
       "semantic_error": null,
@@ -12163,7 +12163,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12174,7 +12174,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-large-4-0",
       "semantic_hash": "bc4909f0d7b2473d6a37dfff7782ca44c383618c9069651c82a38b1451f8eed5",
       "semantic_error": null,
@@ -12214,7 +12214,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12226,7 +12226,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-medium-1-0-23-12",
       "semantic_hash": "7ed4bc62e23a2b19e7cd50189ad009b2161f0789dd756251c5d086b6bdacde11",
       "semantic_error": null,
@@ -12263,7 +12263,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12275,7 +12275,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-medium-3-25-05",
       "semantic_hash": "5b1697c56a4d47b0acbe3b58827c9aa7e054e1c02b1480bd846d911f84d9c181",
       "semantic_error": null,
@@ -12316,7 +12316,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12328,7 +12328,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-medium-3-1-25-08",
       "semantic_hash": "8035e75d4f18479d87427a2bfa1761552f5163e7b45a1f71665ea52c53366146",
       "semantic_error": null,
@@ -12369,7 +12369,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-lifecycle"
@@ -12401,7 +12401,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12412,7 +12412,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-medium-3-25-05",
       "semantic_hash": "5b1697c56a4d47b0acbe3b58827c9aa7e054e1c02b1480bd846d911f84d9c181",
       "semantic_error": null,
@@ -12453,7 +12453,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:16:33Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-lifecycle",
@@ -12513,7 +12513,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12524,7 +12524,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
       "semantic_hash": "36461b6d28e5b105085e5b45ac6c87f2cb1fffb9b943c437b1f4f3490869fc73",
       "semantic_error": null,
@@ -12565,7 +12565,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:16:33Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-lifecycle",
@@ -12580,7 +12580,7 @@
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9",
         "mistral-lifecycle": "c96960eb42a49b9a8ffec8c62af07490b5e8de79866a0c37beabc777282e6e41"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
       "semantic_hash": "36461b6d28e5b105085e5b45ac6c87f2cb1fffb9b943c437b1f4f3490869fc73",
       "semantic_error": null,
@@ -12621,7 +12621,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:16:33Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12633,7 +12633,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-moderation-24-11",
       "semantic_hash": "f6511b66c44cbe88c3c3f5b87b53f292dd4dab2dfa4d4a2ed81837aa40ad8709",
       "semantic_error": null,
@@ -12666,7 +12666,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12677,7 +12677,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-moderation-26-03",
       "semantic_hash": "5684f72c2f316baaa7c3e419c78bdd0940f1dc67a3c7038aa5c491cb40d03db5",
       "semantic_error": null,
@@ -12710,7 +12710,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12721,7 +12721,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-moderation-26-03",
       "semantic_hash": "5684f72c2f316baaa7c3e419c78bdd0940f1dc67a3c7038aa5c491cb40d03db5",
       "semantic_error": null,
@@ -12754,7 +12754,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12766,7 +12766,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ocr-25-03",
       "semantic_hash": "17aac9249f908003a12129c7be9d8ece3de6fd5fbcd95e369f226910ff7c45b3",
       "semantic_error": null,
@@ -12803,7 +12803,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12815,7 +12815,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ocr-2-25-05",
       "semantic_hash": "430fa97ce470b4fff27d9c16a8a476205efd702029878850cbc650ccfaaf84a7",
       "semantic_error": null,
@@ -12848,7 +12848,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12859,7 +12859,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/model-cards/ocr-3-25-12",
       "semantic_hash": "f86a95e5c697b1403ace6c63a07cb7bb0d3baf52d20fb9b28b002d91088cb088",
       "semantic_error": null,
@@ -12892,7 +12892,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12903,7 +12903,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ocr-4-1",
       "semantic_hash": "09287e7667e8b6a87d25d97b5f5a2a408578b9245a0c62c9e79f41ca59550acf",
       "semantic_error": null,
@@ -12936,7 +12936,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12948,7 +12948,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ocr-4-0",
       "semantic_hash": "a8cd5294b209f2ec2e2c3933e24ad9673e3fdf3a87820f230b0fdf330a64298d",
       "semantic_error": null,
@@ -12981,7 +12981,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -12992,7 +12992,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ocr-4-1",
       "semantic_hash": "09287e7667e8b6a87d25d97b5f5a2a408578b9245a0c62c9e79f41ca59550acf",
       "semantic_error": null,
@@ -13025,7 +13025,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13036,7 +13036,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/ocr-4-1",
       "semantic_hash": "09287e7667e8b6a87d25d97b5f5a2a408578b9245a0c62c9e79f41ca59550acf",
       "semantic_error": null,
@@ -13069,7 +13069,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13081,7 +13081,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-saba-25-02",
       "semantic_hash": "220d9ff59f6212215d97217154a78044fe27260540e1616d895905eeedd66a67",
       "semantic_error": null,
@@ -13118,7 +13118,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13130,7 +13130,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-saba-25-02",
       "semantic_hash": "220d9ff59f6212215d97217154a78044fe27260540e1616d895905eeedd66a67",
       "semantic_error": null,
@@ -13167,7 +13167,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13179,7 +13179,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-1-0-24-02",
       "semantic_hash": "c329eebd18d9ff4149e76d60ec1959f28ab97fbd530947471cbe13bc611e76f4",
       "semantic_error": null,
@@ -13216,7 +13216,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13228,7 +13228,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-2-0-24-09",
       "semantic_hash": "5bd770ca8c0e29d20a79c341da6b874811bdfc5b5ecd9b6142643b7e23c2999a",
       "semantic_error": null,
@@ -13266,7 +13266,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13278,7 +13278,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-3-0-25-01",
       "semantic_hash": "9b137fd3dc2a5594501db64a5fef3008862af685662932a8b275a40630971c2d",
       "semantic_error": null,
@@ -13318,7 +13318,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13330,7 +13330,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-3-1-25-03",
       "semantic_hash": "a39d5f079ce0659203a581843d72e07d2be216d4634386d63dacfbb8dc35f0d1",
       "semantic_error": null,
@@ -13371,7 +13371,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13383,7 +13383,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-3-2-25-06",
       "semantic_hash": "96945ad4f0c8af2df21fd8058c34d813fcc1dbed6e24092f041c05534c4eb679",
       "semantic_error": null,
@@ -13424,7 +13424,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13435,7 +13435,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
       "semantic_hash": "70d4b5d64154e2ae9d81c12fa74ad171e59d5c96dd25e2f0ed88876b1c9c5fb2",
       "semantic_error": null,
@@ -13476,7 +13476,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13487,7 +13487,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-3-2-25-06",
       "semantic_hash": "96945ad4f0c8af2df21fd8058c34d813fcc1dbed6e24092f041c05534c4eb679",
       "semantic_error": null,
@@ -13528,7 +13528,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13539,7 +13539,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
       "semantic_hash": "70d4b5d64154e2ae9d81c12fa74ad171e59d5c96dd25e2f0ed88876b1c9c5fb2",
       "semantic_error": null,
@@ -13580,7 +13580,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13612,7 +13612,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13623,7 +13623,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-creative-25-12",
       "semantic_hash": "149288fca7958b93e593c47ac4207761364c00c6d1591f84215f66a3cb85a7bc",
       "semantic_error": null,
@@ -13660,7 +13660,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13671,7 +13671,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03",
       "semantic_hash": "70d4b5d64154e2ae9d81c12fa74ad171e59d5c96dd25e2f0ed88876b1c9c5fb2",
       "semantic_error": null,
@@ -13712,7 +13712,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13754,7 +13754,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13766,7 +13766,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
       "semantic_hash": "51c823d55908202757b744b21b509653e5a1f002f0ad35762f36f2ec18f03586",
       "semantic_error": null,
@@ -13804,7 +13804,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13816,7 +13816,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/mistral-nemo-12b-24-07",
       "semantic_hash": "51c823d55908202757b744b21b509653e5a1f002f0ad35762f36f2ec18f03586",
       "semantic_error": null,
@@ -13854,7 +13854,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13896,7 +13896,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13938,7 +13938,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13949,7 +13949,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/pixtral-12b-24-09",
       "semantic_hash": "09981d88c8b797365d48068e2f84a3d1efe763f078c88189afcd37e3dd03c88f",
       "semantic_error": null,
@@ -13987,7 +13987,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -13999,7 +13999,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/pixtral-12b-24-09",
       "semantic_hash": "09981d88c8b797365d48068e2f84a3d1efe763f078c88189afcd37e3dd03c88f",
       "semantic_error": null,
@@ -14037,7 +14037,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14048,7 +14048,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/pixtral-large-24-11",
       "semantic_hash": "fd2195b95b49780853e922cf8546419a9f0955e14fea12253a9ac3f25173bffa",
       "semantic_error": null,
@@ -14087,7 +14087,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14099,7 +14099,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/pixtral-large-24-11",
       "semantic_hash": "fd2195b95b49780853e922cf8546419a9f0955e14fea12253a9ac3f25173bffa",
       "semantic_error": null,
@@ -14138,7 +14138,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14150,7 +14150,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/pixtral-large-24-11",
       "semantic_hash": "fd2195b95b49780853e922cf8546419a9f0955e14fea12253a9ac3f25173bffa",
       "semantic_error": null,
@@ -14189,7 +14189,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14200,7 +14200,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/voxtral-mini-25-07",
       "semantic_hash": "a1f68cf2342391221ee26b2eabd2ef9e3c0d2f5b9a4ae26676fd3083b5950458",
       "semantic_error": null,
@@ -14237,7 +14237,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14279,7 +14279,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14311,7 +14311,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14343,7 +14343,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14375,7 +14375,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14407,7 +14407,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-20T16:59:25Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14449,7 +14449,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14481,7 +14481,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14523,7 +14523,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14555,7 +14555,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14587,7 +14587,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-20T16:59:25Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14619,7 +14619,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14651,7 +14651,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14683,7 +14683,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14715,7 +14715,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-25T21:38:11Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14747,7 +14747,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-20T16:59:25Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14779,7 +14779,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14811,7 +14811,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-25T21:38:11Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14843,7 +14843,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14854,7 +14854,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
       "semantic_hash": "0780a3c6c6805c73ce12154a0582c8d8d10bfce76afffa7f0db03bad29c37487",
       "semantic_error": null,
@@ -14892,7 +14892,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:21:05Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14903,7 +14903,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
       "semantic_hash": "0780a3c6c6805c73ce12154a0582c8d8d10bfce76afffa7f0db03bad29c37487",
       "semantic_error": null,
@@ -14941,7 +14941,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -14952,7 +14952,7 @@
       "source_hashes": {
         "mistral-models": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.mistral.ai/models/voxtral-small-25-07",
       "semantic_hash": "0780a3c6c6805c73ce12154a0582c8d8d10bfce76afffa7f0db03bad29c37487",
       "semantic_error": null,
@@ -14990,7 +14990,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-20T16:59:25Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -15032,7 +15032,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -15064,7 +15064,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-24T22:22:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -15106,7 +15106,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "mistral-models"
@@ -17722,7 +17722,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -17754,7 +17754,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -17786,7 +17786,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -17797,7 +17797,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-4",
       "semantic_hash": "271b33351e2e94984684185f502cfc7ba2a94094b063593e649e5c8efd08ff86",
       "semantic_error": null,
@@ -17866,7 +17866,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all",
@@ -17880,7 +17880,7 @@
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6",
         "openai-prompt-engineering": "fd53605abf332b1d44021cc13e574fa1c58c70667e7c1daf7b21cd7cc1144c9d"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-4.1",
       "semantic_hash": "9df45e0416c6b9f1fa2b5f93dfd6bb97297bed230b2fbce6b88b200709342601",
       "semantic_error": null,
@@ -17947,7 +17947,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T14:00:02Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-prompt-engineering"
@@ -17979,7 +17979,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18011,7 +18011,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18022,7 +18022,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-4o",
       "semantic_hash": "1e7dfb04c94ee7cde3940664d7dd456b2f8c6917e3ab072d5641b942bb03b920",
       "semantic_error": null,
@@ -18089,7 +18089,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all",
@@ -18103,7 +18103,7 @@
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6",
         "openai-prompt-engineering": "fd53605abf332b1d44021cc13e574fa1c58c70667e7c1daf7b21cd7cc1144c9d"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5",
       "semantic_hash": "088b8ae0c8feb0f04ae9fd0339c355d8ea8bb4d821107e323b49e41ff8dd9cf8",
       "semantic_error": null,
@@ -18172,7 +18172,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18183,7 +18183,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5-codex",
       "semantic_hash": "246d2b0b905780f613fff5e7a2d0c29dbe30303dcad60c4f79043ecbec961237",
       "semantic_error": null,
@@ -18252,7 +18252,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18263,7 +18263,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1",
       "semantic_hash": "0e8daa3e0e09addb9944ab925ee282c1c34f2c8d655fbf8c9b05db46b6d60d6c",
       "semantic_error": null,
@@ -18330,7 +18330,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18341,7 +18341,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1-codex",
       "semantic_hash": "bc06c563ad32fcef48c94da065d3413344398292d48c3a4533515bf67d9a7578",
       "semantic_error": null,
@@ -18410,7 +18410,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18421,7 +18421,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1-codex-max",
       "semantic_hash": "d8b97e4f7e5a9f81914a0506ded90f696634e0a43aa69fd0c9538a83a5c680f2",
       "semantic_error": null,
@@ -18490,7 +18490,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18501,7 +18501,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini",
       "semantic_hash": "c6b4140f98f99f645a6e20df276275f510d0bfe454ffc78855c7c706eaf96848",
       "semantic_error": null,
@@ -18570,7 +18570,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18581,7 +18581,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.2",
       "semantic_hash": "90cc0c7b5f43f9ec72bf0852401c4fdbfc52827d11164c0d005e0d6edb83846d",
       "semantic_error": null,
@@ -18648,7 +18648,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18659,7 +18659,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.2-codex",
       "semantic_hash": "cf85a3ddd2d17ce4de30a86ca4952b4f157b101145c9eee49dfe18ceea42412d",
       "semantic_error": null,
@@ -18728,7 +18728,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18760,7 +18760,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18771,7 +18771,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex",
       "semantic_hash": "1a5a87ba15e9d713b0d1614feceef81cef18c3278fd7b069da5bb620b11e5fe9",
       "semantic_error": null,
@@ -18838,7 +18838,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18849,7 +18849,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.4",
       "semantic_hash": "f4b31bd8c237f006aa69b183ff6edec5b578ef456563c7252e5bcb2034750578",
       "semantic_error": null,
@@ -18927,7 +18927,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18959,7 +18959,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -18970,7 +18970,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-5.5",
       "semantic_hash": "9bd5267d801a378eaeba271b75db20231af896ef4bf89d8f447d96181465e434",
       "semantic_error": null,
@@ -19048,7 +19048,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19083,7 +19083,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19118,7 +19118,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models"
@@ -19129,7 +19129,7 @@
       "source_hashes": {
         "openai-models": "7467bcd87180267f43417314fde54bb2992c2a8c8cb003568db4b6a00682decf"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "semantic_hash": "ded8ad66ea50c29e503a63c60a675c2ee96db07c8eeea84f8aa7709783c55255",
       "semantic_error": null,
@@ -19214,7 +19214,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:28:53Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19249,7 +19249,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-26T18:40:13Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models"
@@ -19260,7 +19260,7 @@
       "source_hashes": {
         "openai-models": "7467bcd87180267f43417314fde54bb2992c2a8c8cb003568db4b6a00682decf"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
       "semantic_hash": "230bf7bf79d1957d28cc6f22460115055309a71999753800adb5c33d2bacf44d",
       "semantic_error": null,
@@ -19345,7 +19345,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19383,7 +19383,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19397,7 +19397,7 @@
         "openai-models": "7467bcd87180267f43417314fde54bb2992c2a8c8cb003568db4b6a00682decf",
         "openai-prompt-engineering": "fd53605abf332b1d44021cc13e574fa1c58c70667e7c1daf7b21cd7cc1144c9d"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "semantic_hash": "73652c0e40d16165e592871f607b0057093bdfe6fb64566db8b19fda4831f24b",
       "semantic_error": null,
@@ -19469,7 +19469,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-12T05:50:01Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19507,7 +19507,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-12T05:50:01Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models",
@@ -19521,7 +19521,7 @@
         "openai-models": "7467bcd87180267f43417314fde54bb2992c2a8c8cb003568db4b6a00682decf",
         "openai-prompt-engineering": "fd53605abf332b1d44021cc13e574fa1c58c70667e7c1daf7b21cd7cc1144c9d"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
       "semantic_hash": "58a0b919e1cc2adc2efffaed9a403e3c38f196c5efed1ef44903a670f72ab728",
       "semantic_error": null,
@@ -19592,7 +19592,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -19603,7 +19603,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o1-mini",
       "semantic_hash": "a0d6aaca4798c3e63d578c8f24075f041a1aff6830491df2809424e4964e70ef",
       "semantic_error": null,
@@ -19672,7 +19672,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -19683,7 +19683,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o1-preview",
       "semantic_hash": "d9ddbdb98d806ce429eeb311e39a7eaec503790b019fcf76d7d1816123f1738d",
       "semantic_error": null,
@@ -19752,7 +19752,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -19763,7 +19763,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o1-pro",
       "semantic_hash": "15d10aed1fd8909d3e0f68a8239509df7f36da8939ab15929732af006cdfa3c4",
       "semantic_error": null,
@@ -19832,7 +19832,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -19843,7 +19843,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o3-deep-research",
       "semantic_hash": "113b06e761cffd8b019a7a47ac9aedde8ad2d36b44bdd202d1b928aa2919cefb",
       "semantic_error": null,
@@ -19912,7 +19912,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -19923,7 +19923,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o3-mini",
       "semantic_hash": "2546acd7d6f46d307e73186837c110eb041d5c6edfdf88525b519da683ebcf16",
       "semantic_error": null,
@@ -19992,7 +19992,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -20003,7 +20003,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o3-pro",
       "semantic_hash": "c614c56675d280b2fb9d2fb1610b2328fbd0190edbbf6ddd6d19382d62b27309",
       "semantic_error": null,
@@ -20072,7 +20072,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -20083,7 +20083,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o4-mini",
       "semantic_hash": "27b1f0ee5746bcd5c7d55a2b8a58bb45b8db61b8fbb502811ded730f8ddc954b",
       "semantic_error": null,
@@ -20152,7 +20152,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:39:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "openai-models-all"
@@ -20163,7 +20163,7 @@
       "source_hashes": {
         "openai-models-all": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://developers.openai.com/api/docs/models/o4-mini-deep-research",
       "semantic_hash": "00eb78e8f476d466917a43e0b72347c06a118dc65798b3a01792efefbba8d53c",
       "semantic_error": null,
@@ -20523,7 +20523,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -20555,7 +20555,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-10T02:56:41Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-models",
@@ -20599,7 +20599,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -20637,7 +20637,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -20675,7 +20675,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -20713,7 +20713,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -20751,7 +20751,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T12:09:24Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-retirement-2026-05"
@@ -20783,7 +20783,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -20794,7 +20794,7 @@
       "source_hashes": {
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-non-reasoning",
       "semantic_hash": "fc6bfce66af6888ea6a2a3276be0193be9079d9f9a64367315377e6dac6a4caa",
       "semantic_error": null,
@@ -20836,7 +20836,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -20847,7 +20847,7 @@
       "source_hashes": {
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning",
       "semantic_hash": "6784be7dace48610a0124c17a2e032af65ad059090116a2a1d51c2de57b79943",
       "semantic_error": null,
@@ -20889,7 +20889,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -20900,7 +20900,7 @@
       "source_hashes": {
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.20-multi-agent-0309",
       "semantic_hash": "b060fd2eda45f7473f39f25ac19e243af0d6d0ca4c071dc6cea550874a16e980",
       "semantic_error": null,
@@ -20942,7 +20942,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -20953,7 +20953,7 @@
       "source_hashes": {
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.3",
       "semantic_hash": "a2202f8d3beb219168ebebd853f7b78142c2e57775ea52ae0fc54bb0d72e2f78",
       "semantic_error": null,
@@ -21005,7 +21005,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -21016,7 +21016,7 @@
       "source_hashes": {
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.5",
       "semantic_hash": "c219e9957dfbc074ecbc806e8c9c0ceeda68356818fc601588072f836539d4be",
       "semantic_error": null,
@@ -21068,7 +21068,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-pricing"
@@ -21079,7 +21079,7 @@
       "source_hashes": {
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.6",
       "semantic_hash": "425d93af26dfc7b6bec4db42d7ead27321076228831c365946ae2beac20b1f5f",
       "semantic_error": null,
@@ -21131,7 +21131,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-24T18:41:48Z",
+      "last_seen_at": "2026-12-25T05:54:09Z",
       "missing_since": null,
       "source_keys": [
         "xai-models",
@@ -21151,7 +21151,7 @@
         "xai-pricing": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09",
         "xai-prompt-caching-best-practices": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7"
       },
-      "semantic_verified_at": "2026-12-24T18:41:48Z",
+      "semantic_verified_at": "2026-12-25T05:54:09Z",
       "semantic_source_url": "https://docs.grok.com/developers/models/grok-4.7",
       "semantic_hash": "55501d50aa8814313f212686a3afa8be13cef3c6ce858a110c7b31cecd318cf6",
       "semantic_error": null,
