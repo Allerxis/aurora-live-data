@@ -1,7 +1,7 @@
 {
   "schema_version": "0.19.0",
   "provider": "anthropic",
-  "generated_at": "2026-12-25T05:54:09Z",
+  "generated_at": "2026-12-25T18:41:06Z",
   "semantics": {
     "present_in_current_sources": "True means the deterministic discovery adapter found this candidate during the current refresh. It does not by itself prove API availability or product availability.",
     "verification_state": "verified_official_detail means facts were parsed during this refresh from a matching official model detail page. verified_official_detail_stale preserves previously verified facts but they must be revalidated before being treated as current."
@@ -18,7 +18,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -50,7 +50,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -93,7 +93,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -125,7 +125,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -157,7 +157,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -200,7 +200,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -243,7 +243,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -275,7 +275,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -307,7 +307,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -350,7 +350,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -361,7 +361,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/fable-5/overview",
       "semantic_hash": "f4612b85f2bfe1d6e39e34ec004112d4a516fb2b2906915b788dc15206943da1",
       "semantic_error": null,
@@ -430,7 +430,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -441,7 +441,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
       "semantic_hash": "df16fcf14940984ce66ba127c3658e22cf698416ac4a556465e01c5d3f232725",
       "semantic_error": null,
@@ -510,7 +510,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -524,7 +524,7 @@
         "anthropic-models": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
       "semantic_hash": "046c728d5f93eb16926bdecea96d6e0a1217d18c74747ef55c5242a1c3745e8e",
       "semantic_error": null,
@@ -592,7 +592,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -603,7 +603,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
       "semantic_hash": "8963641c191ce36184376b20b165a336382af81f81a2d9e41e5265bea541355f",
       "semantic_error": null,
@@ -672,7 +672,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-07T18:56:09Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -686,7 +686,7 @@
         "anthropic-models": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
       "semantic_hash": "407e7c8cbb6a39a7cc74a42cb9a9b36ceedc4b14b92ab5a78acd6fe0c54ad72d",
       "semantic_error": null,
@@ -755,7 +755,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -766,7 +766,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/mythos-5/overview",
       "semantic_hash": "8b246bbec2a2cbbb1f12493f3174ed47b954bcf9c01fc10200a3bafaf039637c",
       "semantic_error": null,
@@ -833,7 +833,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -844,7 +844,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/mythos-5-1/overview",
       "semantic_hash": "b43e2f94e7bcec1121dbcd8da58bc016262a4cab23f1d97e4c1db3d9e22bff85",
       "semantic_error": null,
@@ -911,7 +911,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-11-20T20:09:17Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -922,7 +922,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
       "semantic_hash": "a51e3cc888c6e5f0923596c3b3d505115db6f1c426ff2a9bf49e7d965833b56f",
       "semantic_error": null,
@@ -986,7 +986,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1029,7 +1029,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1072,7 +1072,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1104,7 +1104,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1115,7 +1115,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
       "semantic_hash": "2d98fe3e1bdd0373c866a5508692e3dabe285ef2e02e4c54da0184532b6b8bd8",
       "semantic_error": null,
@@ -1183,7 +1183,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1194,7 +1194,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-5/overview",
       "semantic_hash": "2d98fe3e1bdd0373c866a5508692e3dabe285ef2e02e4c54da0184532b6b8bd8",
       "semantic_error": null,
@@ -1262,7 +1262,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -1276,7 +1276,7 @@
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f",
         "anthropic-prompting-best-practices": "3a7708b34020b208f559e12f7bddf0928bbedc48eeeb1c2c02d917ad00fc51ff"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-6/overview",
       "semantic_hash": "406dc6343172d7cf31efb5f0fa66430da92b28ee896903e226d082a1f01ded92",
       "semantic_error": null,
@@ -1344,7 +1344,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1355,7 +1355,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-7/overview",
       "semantic_hash": "f276f742bc1aed7f42e5a866d0ba0f3b31a91b0489be2d28f0a276ab0f840f38",
       "semantic_error": null,
@@ -1424,7 +1424,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1435,7 +1435,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-4-8/overview",
       "semantic_hash": "13cde435a43c69372bb6b5a576c946e293e4360c5f65196eae4718169ebf24b0",
       "semantic_error": null,
@@ -1504,7 +1504,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1515,7 +1515,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-5/overview",
       "semantic_hash": "26b8b10854bb4832ee2881bc50746b3f52de6f332f788cc24d749b1f6d97dc44",
       "semantic_error": null,
@@ -1584,7 +1584,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1595,7 +1595,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
       "semantic_hash": "7d0f1163ca9e81634647a07a259619a6ca78d89dd2bde4df997220e2dd211a8d",
       "semantic_error": null,
@@ -1664,7 +1664,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -1681,7 +1681,7 @@
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f",
         "anthropic-prompting-best-practices": "3a7708b34020b208f559e12f7bddf0928bbedc48eeeb1c2c02d917ad00fc51ff"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
       "semantic_hash": "4b24bd3cc6788c9299d141199127107dd46eddba5b57fcad1dd9e82c2391dbc2",
       "semantic_error": null,
@@ -1749,7 +1749,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1781,7 +1781,7 @@
       "lifecycle": null,
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1860,7 +1860,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:54:27Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1939,7 +1939,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -1950,7 +1950,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
       "semantic_hash": "45d3d224ca67cb49566e5b3c95d3a8342a3f850f8a1b69b1375dbd9883a72c9b",
       "semantic_error": null,
@@ -2018,7 +2018,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -2029,7 +2029,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
       "semantic_hash": "825f3a7d68d1d75c3d63a3954a4008763ac46d0683fdfa5e16bb6afb26248d9e",
       "semantic_error": null,
@@ -2098,7 +2098,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-10-02T11:26:55Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations"
@@ -2109,7 +2109,7 @@
       "source_hashes": {
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
       "semantic_hash": "a47d5e32b712c6fc2a1dac5cbd9a00ac7ecfdc6c5f9b669d2fb48eed4bdeffb0",
       "semantic_error": null,
@@ -2178,7 +2178,7 @@
       },
       "present_in_current_sources": true,
       "first_discovered_at": "2026-12-21T21:01:23Z",
-      "last_seen_at": "2026-12-25T05:54:09Z",
+      "last_seen_at": "2026-12-25T18:41:06Z",
       "missing_since": null,
       "source_keys": [
         "anthropic-deprecations",
@@ -2192,7 +2192,7 @@
         "anthropic-models": "cf55da8ae8e38f37c98deba43f00bd6a22910910b0e49c16c6319eb1302b766c",
         "anthropic-deprecations": "5ab3409885b43f5de81bfa79b1f30fb568b3f963c4ed13a9dd6cdc21a784568f"
       },
-      "semantic_verified_at": "2026-12-25T05:54:09Z",
+      "semantic_verified_at": "2026-12-25T18:41:06Z",
       "semantic_source_url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
       "semantic_hash": "9bf1a8a51343c00c37e68e1ab9c35d2a709ea68fc5f549f07ef282006822f938",
       "semantic_error": null,
