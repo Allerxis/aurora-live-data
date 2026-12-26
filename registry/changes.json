@@ -1,7 +1,17 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-26T05:46:26Z",
+  "generated_at": "2026-12-26T17:38:43Z",
   "changes": [
+    {
+      "observed_at": "2026-12-26T17:38:43Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "new_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-26T05:46:26Z",
       "entity_type": "source",
@@ -9986,16 +9996,6 @@
       "observed_at": "2026-11-02T21:41:27Z",
       "entity_type": "model_candidate",
       "entity_key": "google:imagen-4.0-generate",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:imagen-4.0-fast-generate-001",
       "change_type": "candidate_not_seen",
       "previous_hash": null,
       "new_hash": null,
