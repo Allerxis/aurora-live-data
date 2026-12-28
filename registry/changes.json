@@ -1,7 +1,57 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-28T06:16:07Z",
+  "generated_at": "2026-12-28T22:22:45Z",
   "changes": [
+    {
+      "observed_at": "2026-12-28T22:22:45Z",
+      "entity_type": "source",
+      "entity_key": "mistral-prompting",
+      "change_type": "content_changed",
+      "previous_hash": "50a928443887be0e67cf337380fe9dba525331cf9d0fd3159351d51eaea0b3a5",
+      "new_hash": "00c71315f5cde8d3507ce68e1a1f11ce51638e5a2e3a5d659ebc57024dec6a08",
+      "source_url": "https://docs.mistral.ai/inference/prompting",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-28T22:22:45Z",
+      "entity_type": "source",
+      "entity_key": "mistral-labs",
+      "change_type": "content_changed",
+      "previous_hash": "f71d82b078f836d99c4073cf1635d8ff8de6c6050ce456e7a639fd0ae31f57eb",
+      "new_hash": "17f71a12a89ee7d8d0e01dd661dad751ce0dc8f86f7ea43455cc7b01bd296b68",
+      "source_url": "https://docs.mistral.ai/inference/labs",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-28T22:22:45Z",
+      "entity_type": "source",
+      "entity_key": "mistral-lifecycle",
+      "change_type": "content_changed",
+      "previous_hash": "c96960eb42a49b9a8ffec8c62af07490b5e8de79866a0c37beabc777282e6e41",
+      "new_hash": "1bafc3a94e4e1568b0ee058a48631cf6894668a458ec3d2d61c97be92a95582e",
+      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-28T22:22:45Z",
+      "entity_type": "source",
+      "entity_key": "mistral-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "98cac3bc58b745a98f01fdb80acc799769bfbb880bc968742d1337c6a99361d4",
+      "new_hash": "892a5fee8fa8b7ebc3ccf778ec56472aaa9ca189be1c4dd4fd5a04ceab297904",
+      "source_url": "https://docs.mistral.ai/inference/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-28T22:22:45Z",
+      "entity_type": "source",
+      "entity_key": "mistral-models",
+      "change_type": "content_changed",
+      "previous_hash": "04e4378eb5d9abb6424d8be101e9c83cf78ce798935aa64ad07b6bc02d91e4d9",
+      "new_hash": "9214b0a76a3976db88a7ec44d5102d814d7240bd09f2b936f30c4ce1c674ebed",
+      "source_url": "https://docs.mistral.ai/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-27T05:37:42Z",
       "entity_type": "source",
@@ -9946,56 +9996,6 @@
       "observed_at": "2026-11-02T21:41:27Z",
       "entity_type": "model_candidate",
       "entity_key": "google:lyria-3-pro-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:lyria-3-clip-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:imagen-4.0-ultra-generate-preview-06-06",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:imagen-4.0-ultra-generate-001",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:imagen-4.0-generate-preview-06-06",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:imagen-4.0-generate-001",
       "change_type": "candidate_not_seen",
       "previous_hash": null,
       "new_hash": null,
