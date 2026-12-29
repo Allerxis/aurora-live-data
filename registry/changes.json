@@ -1,7 +1,67 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-28T22:22:45Z",
+  "generated_at": "2026-12-29T06:59:17Z",
   "changes": [
+    {
+      "observed_at": "2026-12-29T06:59:17Z",
+      "entity_type": "model_candidate",
+      "entity_key": "openai:gpt-4.1-2025-04-14",
+      "change_type": "candidate_not_seen",
+      "previous_hash": null,
+      "new_hash": null,
+      "source_url": null,
+      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
+    },
+    {
+      "observed_at": "2026-12-29T06:59:17Z",
+      "entity_type": "model_candidate",
+      "entity_key": "openai:gpt-5.5-2026-04-23",
+      "change_type": "candidate_discovered",
+      "previous_hash": null,
+      "new_hash": null,
+      "source_url": null,
+      "summary": "A model identifier/name was newly discovered in an official source."
+    },
+    {
+      "observed_at": "2026-12-29T06:59:17Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "fd53605abf332b1d44021cc13e574fa1c58c70667e7c1daf7b21cd7cc1144c9d",
+      "new_hash": "02478097e92243efb03bfe623a0615b6261e6a75873d019decca19bece02eb11",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T06:59:17Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "1a571075d09a046f6f391c278535e477212493e6405df50d74ef2a9efafb82b6",
+      "new_hash": "a675eb8cd88caaf883fbf265af6e1579ed48e619a4bec7b699c70a52c26e5367",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T06:59:17Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "new_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T06:59:17Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "7467bcd87180267f43417314fde54bb2992c2a8c8cb003568db4b6a00682decf",
+      "new_hash": "d8ed9913bff4ff757718014da9525705a5509d2578e0ae1a087c8668ca3d3dfc",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-28T22:22:45Z",
       "entity_type": "source",
@@ -9936,66 +9996,6 @@
       "observed_at": "2026-11-02T21:41:27Z",
       "entity_type": "model_candidate",
       "entity_key": "google:veo-3.0-generate-001",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.0-fast-generate-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.0-fast-generate-001",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-2.0-generate-001",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:lyria-realtime-exp",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:lyria-3.5",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:lyria-3-pro-preview",
       "change_type": "candidate_not_seen",
       "previous_hash": null,
       "new_hash": null,
