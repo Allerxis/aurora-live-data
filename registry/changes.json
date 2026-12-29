@@ -1,7 +1,87 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-29T06:59:17Z",
+  "generated_at": "2026-12-29T19:54:22Z",
   "changes": [
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "mistral-prompting",
+      "change_type": "content_changed",
+      "previous_hash": "00c71315f5cde8d3507ce68e1a1f11ce51638e5a2e3a5d659ebc57024dec6a08",
+      "new_hash": "f4950e034000c2ff9662a3645de6ff2ceaba6e44d8ff69d71c9f80734a4b5890",
+      "source_url": "https://docs.mistral.ai/inference/prompting",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "02478097e92243efb03bfe623a0615b6261e6a75873d019decca19bece02eb11",
+      "new_hash": "fe7f2883164e50f31c83a13ca4bf9e2206208edac05a2cee711bf9013bda9c45",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "mistral-labs",
+      "change_type": "content_changed",
+      "previous_hash": "17f71a12a89ee7d8d0e01dd661dad751ce0dc8f86f7ea43455cc7b01bd296b68",
+      "new_hash": "a2e239f08a423e78d11b166507379b8a0a11ee1bed69dbe7a3173218098d10ff",
+      "source_url": "https://docs.mistral.ai/inference/labs",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "mistral-lifecycle",
+      "change_type": "content_changed",
+      "previous_hash": "1bafc3a94e4e1568b0ee058a48631cf6894668a458ec3d2d61c97be92a95582e",
+      "new_hash": "c1791f1026d5fc5d972cd6e5afb7944fea60e9fc68732ce3eb9d7b0e7ebcd382",
+      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "mistral-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "892a5fee8fa8b7ebc3ccf778ec56472aaa9ca189be1c4dd4fd5a04ceab297904",
+      "new_hash": "e9b8b46f67552857508f8c212558c25446f75993efac4508da7afee4153a5d11",
+      "source_url": "https://docs.mistral.ai/inference/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "a675eb8cd88caaf883fbf265af6e1579ed48e619a4bec7b699c70a52c26e5367",
+      "new_hash": "7ec71cf4f57b5efa3098aa818a0a1d0bad60ad4f35df2fbc6821432ed2c203af",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "mistral-models",
+      "change_type": "content_changed",
+      "previous_hash": "9214b0a76a3976db88a7ec44d5102d814d7240bd09f2b936f30c4ce1c674ebed",
+      "new_hash": "826f0264d492c3b1aa501d2e9f5bf5f88692f67634d7ba74c5577c8e2b5aa1cd",
+      "source_url": "https://docs.mistral.ai/models",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-29T19:54:22Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "d8ed9913bff4ff757718014da9525705a5509d2578e0ae1a087c8668ca3d3dfc",
+      "new_hash": "060ed59565564d9cd276900ad83ba88488d0e05531ec1016e8a0ead7ee1756fc",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-29T06:59:17Z",
       "entity_type": "model_candidate",
@@ -9921,86 +10001,6 @@
       "new_hash": "d38041e1d2820d38961ed33d43e0fc47f20e3e3d3bda3d71c2e33b1139146215",
       "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-04T06:11:16Z",
-      "entity_type": "source",
-      "entity_key": "openai-models-all",
-      "change_type": "content_changed",
-      "previous_hash": "7ad354199679e226364fa87b19aa6844275c55ea15aad0e6cc6668b2bff80440",
-      "new_hash": "09f37bf76f3c2407955ae28dedd4b8c933c69a2147e107909f5c7e1652c67e1a",
-      "source_url": "https://developers.openai.com/api/docs/models/all",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-04T06:11:16Z",
-      "entity_type": "source",
-      "entity_key": "openai-models",
-      "change_type": "content_changed",
-      "previous_hash": "d92b3e8fef7c1c85137acbc554ff716915093112a8533e28ca57f02e6555dcff",
-      "new_hash": "39ff95299428012139a2715c34236896ea747a6ea794c5a28cd1b0bf98607d05",
-      "source_url": "https://developers.openai.com/api/docs/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-03T06:43:19Z",
-      "entity_type": "source",
-      "entity_key": "xai-pricing",
-      "change_type": "content_changed",
-      "previous_hash": "1c0a33fd148fa580eb7724cb8ddea98db1b259100a2e909892a18a44d6ad5451",
-      "new_hash": "83d094e24c34fa4a7aa0846bae965783835b0606772dfda241c408c53346bddc",
-      "source_url": "https://docs.x.ai/developers/pricing",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.1-lite-generate-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.1-generate-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.1-fast-generate-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.0-generate-preview",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
-    },
-    {
-      "observed_at": "2026-11-02T21:41:27Z",
-      "entity_type": "model_candidate",
-      "entity_key": "google:veo-3.0-generate-001",
-      "change_type": "candidate_not_seen",
-      "previous_hash": null,
-      "new_hash": null,
-      "source_url": null,
-      "summary": "The candidate was not found in the currently monitored official sources. This is not by itself proof of deprecation or removal."
     }
   ]
 }
