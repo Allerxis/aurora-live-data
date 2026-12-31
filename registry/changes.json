@@ -1,7 +1,47 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-31T06:11:00Z",
+  "generated_at": "2026-12-31T19:47:43Z",
   "changes": [
+    {
+      "observed_at": "2026-12-31T19:47:43Z",
+      "entity_type": "source",
+      "entity_key": "openai-prompt-engineering",
+      "change_type": "content_changed",
+      "previous_hash": "b58f25fa5f515937eaa0f3fbbfa8c57e6efa6c63b1ac635f72dcfcf66d937096",
+      "new_hash": "d14fa529f71a2e3534021ac8274c295df22bed1e8f722e1626e0fad8f92097d8",
+      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-31T19:47:43Z",
+      "entity_type": "source",
+      "entity_key": "openai-models-all",
+      "change_type": "content_changed",
+      "previous_hash": "7ec71cf4f57b5efa3098aa818a0a1d0bad60ad4f35df2fbc6821432ed2c203af",
+      "new_hash": "2263b9dc2608ad94939a53324268aeafba052168ffba483c86b746100818fe35",
+      "source_url": "https://developers.openai.com/api/docs/models/all",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-31T19:47:43Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "new_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2026-12-31T19:47:43Z",
+      "entity_type": "source",
+      "entity_key": "openai-models",
+      "change_type": "content_changed",
+      "previous_hash": "060ed59565564d9cd276900ad83ba88488d0e05531ec1016e8a0ead7ee1756fc",
+      "new_hash": "bb51caed04034605d1b38375cca38118c4f99c2c9621e14a6cb3c09439e89db6",
+      "source_url": "https://developers.openai.com/api/docs/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-31T06:11:00Z",
       "entity_type": "source",
@@ -9960,46 +10000,6 @@
       "previous_hash": "89bd73457607fd2433be092f36e8d8bcad64016b3c1273113a3f1a188f5eb171",
       "new_hash": "f8c22bc1de12d772ee7cc461f90541ca05dd133bc07b923d993c1dbd5f1a0f9a",
       "source_url": "https://developers.openai.com/api/docs/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-04T19:42:41Z",
-      "entity_type": "source",
-      "entity_key": "mistral-prompting",
-      "change_type": "content_changed",
-      "previous_hash": "e797b5f06b7bef87247b74d1afd892333f9c1630ab4f261de85233b67018b8fb",
-      "new_hash": "e113f3507cdf13d24e7033698b0955e07f7550d1ef3b696d2a20bc902c70b55c",
-      "source_url": "https://docs.mistral.ai/inference/prompting",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-04T19:42:41Z",
-      "entity_type": "source",
-      "entity_key": "openai-prompt-engineering",
-      "change_type": "content_changed",
-      "previous_hash": "0d7cdc505fba4d6ad53e70df95a8f3d1d8d419caf0923c88d5959f11f60cf4d4",
-      "new_hash": "fa5a39dd7124e05454ca6a84250992ac82f0425d4237f2e8c70cca194b21fd78",
-      "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-04T19:42:41Z",
-      "entity_type": "source",
-      "entity_key": "mistral-labs",
-      "change_type": "content_changed",
-      "previous_hash": "5d0929c6d44aa7ca81dfe61ebf74c4166edee34aabc2ed442b57ba832ba7b72a",
-      "new_hash": "dadac99b874f26242f67687d560563cff4a500d4ba301a5d2234ef13c778d0bd",
-      "source_url": "https://docs.mistral.ai/inference/labs",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-04T19:42:41Z",
-      "entity_type": "source",
-      "entity_key": "mistral-lifecycle",
-      "change_type": "content_changed",
-      "previous_hash": "790b5cb8296d2bbdac3c5f2ce3365a21e3ffefe6de5ebca15ce057f6f9d4eaf3",
-      "new_hash": "96a9ee14766b2bf182691b46aee6f604a0009a2b0200ce44a7cd17af76a5f35c",
-      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
       "summary": "Normalized official-source content changed."
     }
   ]
