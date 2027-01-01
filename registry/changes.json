@@ -1,7 +1,77 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2026-12-31T19:47:43Z",
+  "generated_at": "2027-01-01T06:45:13Z",
   "changes": [
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "model_candidate",
+      "entity_key": "xai:grok-5-beta",
+      "change_type": "candidate_discovered",
+      "previous_hash": null,
+      "new_hash": null,
+      "source_url": null,
+      "summary": "A model identifier/name was newly discovered in an official source."
+    },
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "model_semantics",
+      "entity_key": "xai:grok-5-beta",
+      "change_type": "semantic_verified",
+      "previous_hash": null,
+      "new_hash": "caae433a55415611e877ee970a1bd5d70f83e33a12102105171cc43200ba1d66",
+      "source_url": "https://docs.grok.com/developers/models/grok-5-beta",
+      "summary": "Deterministic facts were verified from the official xAI model detail page."
+    },
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "source",
+      "entity_key": "xai-prompt-caching-best-practices",
+      "change_type": "content_changed",
+      "previous_hash": "db9d039c04fc5f6db3b1fc2f3e9699c5e7f6096bad1efc0867950b7ef3230da7",
+      "new_hash": "126a6f924495eb353db1a854ff16240c7176e671b4ad1ed6de26d3c28811448b",
+      "source_url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "source",
+      "entity_key": "xai-pricing",
+      "change_type": "content_changed",
+      "previous_hash": "67db5a57e21244b8c6dc3cfcfb11c833f8a9f4082d7a37fd6faec344fcdd7b09",
+      "new_hash": "53f611c5cfd1984427ce33d948dd734f4b9178c8ac48a38502e05a90cff267d0",
+      "source_url": "https://docs.grok.com/developers/pricing",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "source",
+      "entity_key": "xai-retirement-2026-05",
+      "change_type": "content_changed",
+      "previous_hash": "792ee92a54bece3182e33c34e93b09f944b3bf87072a8f302c6108550df34dcb",
+      "new_hash": "bfac279638f5240e978ef8457130d0c6f19430226942cb75e46d25c87e27a285",
+      "source_url": "https://docs.grok.com/developers/migration/may-15-retirement",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "new_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2027-01-01T06:45:13Z",
+      "entity_type": "source",
+      "entity_key": "xai-models",
+      "change_type": "content_changed",
+      "previous_hash": "3710985f3ce88f3bf2f6129a9bf78e6bd28a8ba43bdc0db4e6969f7cf9084415",
+      "new_hash": "50a66f4bacb4147abe5ff506481c45d2eaa57d9f17c9888d9aa78ad364dc88a0",
+      "source_url": "https://docs.grok.com/developers/models",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2026-12-31T19:47:43Z",
       "entity_type": "source",
@@ -9930,76 +10000,6 @@
       "previous_hash": "d38041e1d2820d38961ed33d43e0fc47f20e3e3d3bda3d71c2e33b1139146215",
       "new_hash": "93b28421b7230ead93898b4558ba57240be56be4705c044091933cf0e393c211",
       "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "openai-models-all",
-      "change_type": "content_changed",
-      "previous_hash": "b3953459882afbc7307f74139eff6bb38f21de8ad411c58b8bebcce1d79795e7",
-      "new_hash": "b2cfe6ec3a092712b2337dedeb4d6068e98bd0914f1e103b7386f39b3256b3b5",
-      "source_url": "https://developers.openai.com/api/docs/models/all",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "meta-llama-docs",
-      "change_type": "content_changed",
-      "previous_hash": "790c888d632a6c68a4921b79b49b1999b01287ef5d5fb13cb83b8340816f543f",
-      "new_hash": "184d43633134c9ac49faf7fd046011997dce5c90d23725db6d3f7434855fce76",
-      "source_url": "https://dev.meta.ai/",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "meta-llama",
-      "change_type": "content_changed",
-      "previous_hash": "790c888d632a6c68a4921b79b49b1999b01287ef5d5fb13cb83b8340816f543f",
-      "new_hash": "ba741f765b66a77e35a6977b664c7851ad1e983dc8a4dc50a2d7150fc0114416",
-      "source_url": "https://dev.meta.ai/",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "xai-models",
-      "change_type": "content_changed",
-      "previous_hash": "ac61194d030e8ad2d9abcba5a2399fd43a451cc2cafa4a5221ffacb6872d745a",
-      "new_hash": "8088474446cf7fa55bf7220b2a6036192697f5c0dd6c071f113a5599967034be",
-      "source_url": "https://docs.x.ai/developers/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "mistral-models",
-      "change_type": "content_changed",
-      "previous_hash": "72de662cd245c5adf9d93cfab21040a7c2d4edf116eb678d43b3902c387acbb6",
-      "new_hash": "0720db60b4af9f1169a69b89713059f6282c72816f34e32e91c8f6555bb35379",
-      "source_url": "https://docs.mistral.ai/models",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "anthropic-models",
-      "change_type": "content_changed",
-      "previous_hash": "4e64446362d8173dd46fa1cb4e697c70dd1ab36c3a34e4f24393f407d226c047",
-      "new_hash": "cfd15881e1da50fd389f4df246aca783a805f8cd99237d698274a23e08ebdd03",
-      "source_url": "https://platform.claude.com/docs/en/models/overview",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "openai-models",
-      "change_type": "content_changed",
-      "previous_hash": "89bd73457607fd2433be092f36e8d8bcad64016b3c1273113a3f1a188f5eb171",
-      "new_hash": "f8c22bc1de12d772ee7cc461f90541ca05dd133bc07b923d993c1dbd5f1a0f9a",
-      "source_url": "https://developers.openai.com/api/docs/models",
       "summary": "Normalized official-source content changed."
     }
   ]
