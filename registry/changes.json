@@ -1,7 +1,27 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2027-01-01T06:45:13Z",
+  "generated_at": "2027-01-01T19:47:12Z",
   "changes": [
+    {
+      "observed_at": "2027-01-01T19:47:12Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "new_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2027-01-01T19:47:12Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "new_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2027-01-01T06:45:13Z",
       "entity_type": "model_candidate",
@@ -9980,26 +10000,6 @@
       "previous_hash": "83d094e24c34fa4a7aa0846bae965783835b0606772dfda241c408c53346bddc",
       "new_hash": "ac78f280cb24cece2fe508b4b7e35317fad5c17305d86ddfbada4c381ed09665",
       "source_url": "https://docs.x.ai/developers/pricing",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "xai-retirement-2026-05",
-      "change_type": "content_changed",
-      "previous_hash": "9ef612a1a4e93dd05f2bdf036242bde17514a2adaba225351598c3f86c0c6288",
-      "new_hash": "48271ddc3737238f0255b37006af84b9554d11a1533188bea962d1f229737f6e",
-      "source_url": "https://docs.x.ai/developers/migration/may-15-retirement",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "anthropic-deprecations",
-      "change_type": "content_changed",
-      "previous_hash": "d38041e1d2820d38961ed33d43e0fc47f20e3e3d3bda3d71c2e33b1139146215",
-      "new_hash": "93b28421b7230ead93898b4558ba57240be56be4705c044091933cf0e393c211",
-      "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "summary": "Normalized official-source content changed."
     }
   ]
