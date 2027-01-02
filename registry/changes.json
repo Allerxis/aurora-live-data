@@ -1,7 +1,27 @@
 {
   "schema_version": "0.19.0",
-  "generated_at": "2027-01-01T19:47:12Z",
+  "generated_at": "2027-01-02T06:00:11Z",
   "changes": [
+    {
+      "observed_at": "2027-01-02T06:00:11Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama-docs",
+      "change_type": "content_changed",
+      "previous_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "new_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
+    {
+      "observed_at": "2027-01-02T06:00:11Z",
+      "entity_type": "source",
+      "entity_key": "meta-llama",
+      "change_type": "content_changed",
+      "previous_hash": "e1e24851c55d8724b7406f40b78249cad03783040b973aeb3ff5f7ad00e9ce8c",
+      "new_hash": "a4bb4bd6780f07dfb5b6d51b73c2638a06515c082f956c680e8b87aaeff3142e",
+      "source_url": "https://dev.meta.ai/",
+      "summary": "Normalized official-source content changed."
+    },
     {
       "observed_at": "2027-01-01T19:47:12Z",
       "entity_type": "source",
@@ -9980,26 +10000,6 @@
       "previous_hash": "fa5a39dd7124e05454ca6a84250992ac82f0425d4237f2e8c70cca194b21fd78",
       "new_hash": "e37ef7d45a8e55032368487cc5304b44e1a0bf339959446d800a3c52159040e5",
       "source_url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "mistral-lifecycle",
-      "change_type": "content_changed",
-      "previous_hash": "96a9ee14766b2bf182691b46aee6f604a0009a2b0200ce44a7cd17af76a5f35c",
-      "new_hash": "8031ca782d32d7874ecc41c2278015f91c88b85f59d01fedfac3d4e60496b72a",
-      "source_url": "https://docs.mistral.ai/inference/model-lifecycle",
-      "summary": "Normalized official-source content changed."
-    },
-    {
-      "observed_at": "2026-11-20T20:09:17Z",
-      "entity_type": "source",
-      "entity_key": "xai-pricing",
-      "change_type": "content_changed",
-      "previous_hash": "83d094e24c34fa4a7aa0846bae965783835b0606772dfda241c408c53346bddc",
-      "new_hash": "ac78f280cb24cece2fe508b4b7e35317fad5c17305d86ddfbada4c381ed09665",
-      "source_url": "https://docs.x.ai/developers/pricing",
       "summary": "Normalized official-source content changed."
     }
   ]
